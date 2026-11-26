@@ -1,0 +1,37 @@
+{
+ "name": "Consortium IoMT data management",
+ "ref": "Xu et al., Sci Rep 2026, 10.1038/s41598-026-58490-2",
+ "fields": {
+  "sbp": {
+   "kind": "int",
+   "size": 191
+  },
+  "dbp": {
+   "kind": "int",
+   "size": 131
+  }
+ },
+ "exposures": [
+  {
+   "id": "E1",
+   "op": "hash",
+   "inputs": [
+    "sbp",
+    "dbp"
+   ],
+   "observer": "consortium ledger",
+   "note": "SHA-256 of the reading stored on chain"
+  },
+  {
+   "id": "E2",
+   "op": "sign",
+   "inputs": [
+    "sbp",
+    "dbp"
+   ],
+   "observer": "consortium ledger",
+   "verify_key": "public",
+   "note": "RSA signature on the hash"
+  }
+ ]
+}

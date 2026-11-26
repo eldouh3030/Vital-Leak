@@ -1,0 +1,15 @@
+id	verdict	construct	input	observer	data	note
+145	direct	plaintext on ledger	plaintext vitals	permissioned ledger	vitals+report hash	vitals and patient details written to Fabric ledger in clear; IPFS hash of report
+20	leak	sha256 of health data, RSA-signed	plaintext readings	consortium chain	BP, ventilator, dialysis readings	stores only data hashes on chain; client signs hash of health data
+164	noexp	hash of multimedia	files	chain	images/video	high-entropy content, not guessable
+113	safe?	hash chaining of encrypted tx	ciphertext	permissioned	records	transactions encrypted before hashing
+473	none	SHA for identity	-	-	ECG	no data hash exposed
+604	leak	adaptive hash of diagnostic output	plaintext class label	blockchain	heart disease class	diagnostic outputs hashed and stored on chain; no key mentioned
+66	vague	custom lightweight hash + blockchain	unclear	blockchain	EHR	no exact description of on-chain content
+74	leak	message-derived key	plaintext data matrix	cloud	sensor health data	key generated from hash value of the data matrix, then ECC encrypt; guess-and-decrypt test
+194	leak-id	unsalted hash of patient identity h(Pid)	plaintext identifier	network eavesdropper	patient ID	patient identity transmitted as h(Pid); data key K=h(x||an||Z||Pid) is randomized, so data safe
+79	unclear	IOTA tangle hash records + WOTS signatures	unclear	public DLT (IOTA)	health data	hash values recorded on tangle; input of hash not specified
+422	leak	SHCT hash + SignaVault signature over message M	plaintext (likely)	network, cloud	health sensor data	encrypted packet carries digitally signed hash of M; verifier recomputes hash after decrypt
+165	safe	SHA-256(SALT||data), hidden salt	plaintext + secret salt	storage verifier	IoT data	secret salt acts as key; mitigated if salt stays secret
+177	vague	hash-based ZK commitment, AES-GCM	unclear	consortium chain	telehealth FHIR	no exposed deterministic value found in text
+0	se-known	searchable encryption keyword tags and range index	keyword tags	fog/cloud	EHR keywords	declares formal leakage function; access/search pattern leakage is known SE literature

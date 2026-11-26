@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Vital Leak: code and data for a systematic study of low-entropy leakage in IoMT security designs"
+version: 1.0.0
+date-released: 2026-11-26
+license: MIT
+repository-code: "https://github.com/eldouh3030/Vital-Leak"
+authors:
+  - family-names: El-Douh
+    given-names: Ahmed A.
+    orcid: "https://orcid.org/0000-0003-0987-0013"
+    affiliation: "Cybersecurity Department, Faculty of Information Technology, Philadelphia University, Amman, Jordan"

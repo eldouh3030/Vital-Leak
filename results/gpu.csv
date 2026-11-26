@@ -1,0 +1,4 @@
+device,algo,hashes_per_s,source
+RTX 4090 (hashcat 6.2.6),SHA2-256,21188100000,https://hashcat.net/forum/post-56468.html
+RTX 4090 (hashcat 6.2.6),MD5,149800000000,https://hashcat.net/forum/post-56468.html
+RTX 3090 (hashcat),SHA2-256,9713200000,https://gist.github.com/Chick3nman/e4fcee00cb6d82874dace72106d73fef

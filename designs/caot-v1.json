@@ -1,0 +1,37 @@
+{
+ "name": "CAOT-ECC as submitted (self-audit)",
+ "ref": "our earlier design",
+ "fields": {
+  "critical": {
+   "kind": "enum",
+   "size": 2
+  },
+  "hr": {
+   "kind": "int",
+   "size": 191
+  }
+ },
+ "exposures": [
+  {
+   "id": "E1",
+   "op": "meta",
+   "inputs": [],
+   "observer": "network",
+   "depends_on": [
+    "critical"
+   ],
+   "note": "mode byte in clear"
+  },
+  {
+   "id": "E2",
+   "op": "sign",
+   "inputs": [
+    "hr"
+   ],
+   "observer": "network",
+   "verify_key": "public",
+   "note": "Ed25519 over ciphertext, AEAD with session key",
+   "over": "ciphertext"
+  }
+ ]
+}

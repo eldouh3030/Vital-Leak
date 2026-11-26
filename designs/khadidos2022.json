@@ -1,0 +1,32 @@
+{
+ "name": "Random hashing key for cloud data",
+ "ref": "Khadidos et al., J Sensors 2022, 10.1155/2022/8457116",
+ "fields": {
+  "hr": {
+   "kind": "int",
+   "size": 191
+  },
+  "spo2": {
+   "kind": "int",
+   "size": 31
+  },
+  "temp": {
+   "kind": "float",
+   "size": 81
+  }
+ },
+ "exposures": [
+  {
+   "id": "E1",
+   "op": "kdf_key",
+   "inputs": [
+    "hr",
+    "spo2",
+    "temp"
+   ],
+   "observer": "cloud",
+   "ciphertext_seen": true,
+   "note": "key from the hash of the data matrix"
+  }
+ ]
+}

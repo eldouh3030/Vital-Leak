@@ -1,0 +1,27 @@
+{
+ "name": "Edge cryptographic pipeline (ECC, SHCT, SignaVault)",
+ "ref": "Automatika 2025, 10.1080/00051144.2025.2569115",
+ "fields": {
+  "hr": {
+   "kind": "int",
+   "size": 191
+  },
+  "spo2": {
+   "kind": "int",
+   "size": 31
+  }
+ },
+ "exposures": [
+  {
+   "id": "E1",
+   "op": "sign",
+   "inputs": [
+    "hr",
+    "spo2"
+   ],
+   "observer": "network",
+   "verify_key": "public",
+   "note": "signed hash of M next to the ciphertext"
+  }
+ ]
+}

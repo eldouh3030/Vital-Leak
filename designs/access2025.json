@@ -1,0 +1,27 @@
+{
+ "name": "AI-driven IoT framework with hidden salt",
+ "ref": "IEEE Access 2025, 10.1109/ACCESS.2025.3576506",
+ "fields": {
+  "hr": {
+   "kind": "int",
+   "size": 191
+  },
+  "spo2": {
+   "kind": "int",
+   "size": 31
+  }
+ },
+ "exposures": [
+  {
+   "id": "E1",
+   "op": "hash",
+   "inputs": [
+    "hr",
+    "spo2"
+   ],
+   "observer": "storage",
+   "salt": "secret",
+   "note": "SHA-256(SALT+data)"
+  }
+ ]
+}

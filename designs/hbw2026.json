@@ -1,0 +1,21 @@
+{
+ "name": "Heart disease monitoring with adaptive hash",
+ "ref": "Sci Rep 2026, 10.1038/s41598-026-57620-0",
+ "fields": {
+  "label": {
+   "kind": "enum",
+   "size": 5
+  }
+ },
+ "exposures": [
+  {
+   "id": "E1",
+   "op": "hash",
+   "inputs": [
+    "label"
+   ],
+   "observer": "blockchain miners",
+   "note": "hash of the diagnostic output"
+  }
+ ]
+}

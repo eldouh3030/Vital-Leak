@@ -1,0 +1,27 @@
+{
+ "name": "CAOT-ECC fixed",
+ "ref": "this work",
+ "fields": {
+  "critical": {
+   "kind": "enum",
+   "size": 2
+  },
+  "hr": {
+   "kind": "int",
+   "size": 191
+  }
+ },
+ "exposures": [
+  {
+   "id": "E2",
+   "op": "sign",
+   "inputs": [
+    "hr"
+   ],
+   "observer": "network",
+   "verify_key": "public",
+   "note": "signature over ciphertext; type byte inside AEAD; padded length",
+   "over": "ciphertext"
+  }
+ ]
+}

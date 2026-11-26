@@ -1,0 +1,35 @@
+{
+ "name": "Lightweight IoMT data sharing",
+ "ref": "WCMC 2021, 10.1155/2021/8402138",
+ "fields": {
+  "pid": {
+   "kind": "id",
+   "size": 10000000.0,
+   "identifier": true
+  },
+  "data": {
+   "kind": "blob"
+  }
+ },
+ "exposures": [
+  {
+   "id": "E1",
+   "op": "hash",
+   "inputs": [
+    "pid"
+   ],
+   "observer": "network",
+   "note": "h(Pid) sent in clear"
+  },
+  {
+   "id": "E2",
+   "op": "kdf_key",
+   "inputs": [
+    "data"
+   ],
+   "observer": "cloud",
+   "nonce_bits": 160,
+   "note": "K=h(x||an||Z||Pid) with random x"
+  }
+ ]
+}
