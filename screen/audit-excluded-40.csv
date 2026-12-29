@@ -1,0 +1,41 @@
+no,doi,claude_decision,possible_exposure,reason
+1,10.1007/s12083-026-02260-4,candidate,possible C1,payload hashing with SHA-256 on blockchain for IoMD
+2,10.1016/j.cose.2024.104138,not candidate,,authentication protocol (no abstract in OpenAlex)
+3,10.1007/s12652-026-05081-8,not candidate,,encrypted analytics (no abstract in OpenAlex)
+4,10.1109/ACCESS.2025.3593197,not candidate,,authentication with hash and XOR
+5,10.1063/5.0150469,candidate,no (keyed),DKHMAC values mapped to blockchain
+6,10.1109/LNET.2025.3563434,not candidate,,signatures on federated model updates
+7,10.1080/15376494.2025.2513058,candidate,unclear,SHA-256 blockchain for integrity of fetal monitoring data
+8,10.34768/amcs-2023-0044,candidate,unclear,reconfigurable hashing and encryption in blockchain IoMT
+9,10.1109/PAIS60821.2023.10322083,not candidate,,authentication and key agreement
+10,10.1007/s11276-020-02482-1,unknown,,no abstract in OpenAlex
+11,10.1109/ACCESS.2019.2921999,not candidate,,authentication with chaotic hash
+12,10.3390/computers15030144,not candidate,,deduplication inside own gateways (same rule as coded designs)
+13,10.1109/JIOT.2022.3175756,not candidate,,authentication with PUF
+14,10.1142/S0217984926500685,not candidate,,quantum signatures on commands
+15,10.1080/01969722.2022.2137644,not candidate,,authentication protocol
+16,10.1007/s11276-017-1597-8,not candidate,,attribute-based public-key scheme for WBAN (title; no abstract)
+17,10.1109/ACCESS.2021.3084135,not candidate,,authentication protocol
+18,10.1007/978-981-96-3284-8_28,not candidate,,overview of lightweight cryptography and key management (title; no abstract)
+19,10.1007/s41870-023-01569-0,not candidate,,attribute-based signcryption scheme (title; no abstract)
+20,10.12720/jait.16.12.1706-1723,not candidate,,benchmark of algorithms
+21,10.1109/ICERCS63125.2024.10895327,candidate,no (hash of ciphertext),AES then SHA-256 of ciphertext
+22,10.1109/JSYST.2018.2883411,not candidate,,vehicular authentication
+23,10.1109/ACCESS.2025.3630350,not candidate,,authentication protocol
+24,10.1109/SoutheastCon51012.2023.10115208,not candidate,,DNP3 signatures
+25,10.1109/ICWITE59797.2024.10503309,candidate,no (keyed),XOR-HMAC payload protection for medical MQTT
+26,10.1109/INCSST64791.2025.11210305,not candidate,,key generation and secret sharing
+27,10.1007/978-981-13-7403-6_44,not candidate,,biometric authentication scheme (title; no abstract)
+28,10.1109/JIOT.2019.2929803,unknown,,no abstract in OpenAlex
+29,10.1038/s41598-024-71682-y,not candidate,,deduplication inside own fog nodes (same rule as coded designs)
+30,10.1155/2018/7574238,not candidate,,authentication protocol
+31,10.1016/j.future.2017.06.023,not candidate,,RFID authentication scheme (title; no abstract)
+32,10.1016/j.jisa.2021.102817,not candidate,,PUF authentication protocols (title; no abstract)
+33,,not candidate,,mutual authentication scheme (title; no DOI)
+34,10.1109/ACCESS.2018.2873288,not candidate,,signature performance on WSN
+35,10.1109/NaNA66698.2025.00075,candidate,unclear (salted ID hash),identifiers hashed with SHA-256 and salt before storage
+36,10.1145/3432250,not candidate,,programmable matter
+37,10.1007/s10791-025-09876-9,candidate,no (image input is not low-entropy),image key stream derived from SHA-256 of the image
+38,10.1016/j.csa.2024.100066,not candidate,,authentication protocol
+39,10.1080/01969722.2023.2177801,not candidate,,vehicular key agreement
+40,10.1504/IJAHUC.2025.144400,not candidate,,key update protocol
