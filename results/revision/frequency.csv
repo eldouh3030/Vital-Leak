@@ -1,0 +1,9 @@
+dataset,signal,splits,acc_mean,acc_min,acc_max,mode_baseline
+eICU-demo,spo2,20,0.748,0.48,0.998,0.196
+eICU-demo,rr,20,0.402,0.122,0.702,0.082
+eICU-demo,hr,20,0.142,0.043,0.28,0.026
+eICU-demo,temp,20,0.106,0.003,0.245,0.078
+MIMIC-IV-demo,spo2,20,0.455,0.096,0.734,0.21
+MIMIC-IV-demo,rr,20,0.196,0.034,0.514,0.089
+MIMIC-IV-demo,hr,20,0.038,0.001,0.094,0.028
+MIMIC-IV-demo,temp,17,0.015,0.0,0.083,0.104

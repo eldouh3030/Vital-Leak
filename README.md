@@ -14,7 +14,13 @@ Code, data and results for the paper *When Hashes Leak Vital Signs: A Systematic
 | `run_extra.py` | Unknown message encoding and patient-level bootstrap intervals |
 | `run_labels_ids.py` | Diagnosis codes and patient identifiers on the MIMIC-IV demo |
 | `make_figures.py` | Figures 1 to 3 |
-| `results/` | All results reported in the paper |
+| `run_revision.py` | Revision: patient-disjoint cohorts and counts, G on target readings, bootstrap intervals, 20 repeated splits, cross-database orders, joint versus summed guesswork |
+| `run_timing.py` | Revision: end-to-end attacks on the confirmed designs (signature verification and decryption per guess), repeated runs |
+| `run_fixes.py` | Revision: controlled test of the design rules with a negative control |
+| `run_freq.py`, `run_meta.py` | Revision: frequency analysis over 20 splits; metadata leakage with intervals and a negative control |
+| `run_all_revision.sh` | Runs all revision experiments (about 25 minutes on one core) |
+| `MANIFEST.md` | Reproducibility manifest |
+| `results/` | All results reported in the paper (`results/revision/` for the revised version) |
 | `checklist.md` | Checklist for authors and reviewers |
 | `data/` | Download instructions for the eICU-CRD demo and the MIMIC-IV clinical database demo |
 

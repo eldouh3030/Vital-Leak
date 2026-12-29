@@ -1,0 +1,21 @@
+{
+ "name": "Same design (reading B: integrity hash over the plaintext record)",
+ "fields": {
+  "vitals": {
+   "kind": "int",
+   "size": 4096
+  }
+ },
+ "exposures": [
+  {
+   "id": "E1",
+   "op": "hash",
+   "inputs": [
+    "vitals"
+   ],
+   "observer": "Algorand ledger",
+   "over": "plaintext"
+  }
+ ],
+ "ref": "Divya and Uma Priyadarsini, Sci Rep 2025, 10.1038/s41598-025-08527-9"
+}

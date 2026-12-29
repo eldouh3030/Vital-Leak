@@ -1,0 +1,3 @@
+dataset,readings_hr_spo2,patients,stays,critical_rate,critical_rate_ci,patients_with_critical,length_acc,length_acc_ci,control_acc,majority_baseline,baseline_ci
+eICU-demo,1433469,1766,2317,0.0369,0.033-0.041,1243,0.844,0.832-0.856,0.781,0.781,0.762-0.804
+MIMIC-IV-demo,12562,100,140,0.0254,0.018-0.034,46,0.856,0.812-0.898,0.685,0.685,0.604-0.776

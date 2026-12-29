@@ -1,0 +1,15 @@
+aux,target,signal,G_target,cross_dict_mean,cross_within10,same_db_dict_mean
+eICU-demo,MIMIC-IV-demo,hr,29.84,31.83,0.193,31.98
+eICU-demo,MIMIC-IV-demo,spo2,4.09,4.13,0.979,4.19
+eICU-demo,MIMIC-IV-demo,rr,8.81,8.89,0.666,8.54
+eICU-demo,MIMIC-IV-demo,sbp,33.53,36.94,0.169,40.48
+eICU-demo,MIMIC-IV-demo,dbp,22.26,24.0,0.257,23.25
+eICU-demo,MIMIC-IV-demo,map,22.52,24.12,0.268,23.02
+eICU-demo,MIMIC-IV-demo,temp,13.94,16.7,0.382,16.83
+MIMIC-IV-demo,eICU-demo,hr,28.78,30.96,0.215,28.37
+MIMIC-IV-demo,eICU-demo,spo2,4.39,4.44,0.963,4.26
+MIMIC-IV-demo,eICU-demo,rr,9.66,9.77,0.64,9.43
+MIMIC-IV-demo,eICU-demo,sbp,38.61,41.64,0.16,39.74
+MIMIC-IV-demo,eICU-demo,dbp,21.01,22.83,0.275,20.24
+MIMIC-IV-demo,eICU-demo,map,23.96,25.37,0.258,22.66
+MIMIC-IV-demo,eICU-demo,temp,11.48,14.93,0.437,11.91

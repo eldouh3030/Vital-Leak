@@ -1,0 +1,13 @@
+rule,construction,targets,recovered,device_us_per_reading,extra_bytes,note
+R1,unkeyed SHA-256 on ledger (leaking),200,1.0,0.6,0.0,observer recomputes the digest
+R1,"HMAC-SHA-256, device key",20,0.0,1.4,0.0,attacker lacks the key
+R1,"commitment SHA-256(r||x), 128-bit r kept off-ledger",20,0.0,0.9,16.0,r travels with the encrypted record
+R2,ECDSA over plaintext (leaking),50,1.0,22.7,0.0,one verification per guess
+R2,ECDSA over AES-GCM ciphertext,5,0.0,23.4,0.0,signed bytes are random to the observer
+R3,key = SHA-256(record) (leaking),50,1.0,6.5,0.0,guess -> key -> decrypt
+R3,random data key,5,0.0,2.2,0.0,key wrapping cost not included
+control,SHA-256 of 128-bit random value,20,0.0,0.0,0.0,attack must fail
+R6,"deterministic tag, SpO2 (leaking)",20 splits,0.748,1.8,0.0,frequency analysis; range 0.480-0.998
+R6,"randomized AES-GCM, SpO2",20 splits,0.196,1.3,28.0,every tag unique; attacker can only guess the most common value
+R4,compact JSON length (leaking),200000,0.844,0.0,0.0,majority baseline 0.782
+R4,padded to 32 bytes,200000,0.782,0.0,9.6,accuracy equals majority baseline 0.782

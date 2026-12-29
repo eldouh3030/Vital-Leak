@@ -1,0 +1,9 @@
+dataset,fields,target_readings,range_bits,sum_single_G_bits,joint_G,joint_G_bits,overstatement_bits,dict_coverage,dict_mean_seen
+eICU-demo,sbp+dbp,83278,15.2,9.62,1634.9,10.67,-1.06,0.964,1750.8
+eICU-demo,hr+spo2,452525,13.5,6.9,252.2,7.98,-1.08,0.999,257.0
+eICU-demo,hr+spo2+rr,365758,19.7,10.19,5360.3,12.39,-2.2,0.98,5825.6
+eICU-demo,sbp+dbp+map,83247,22.6,14.09,11155.6,13.45,0.65,0.735,13460.5
+MIMIC-IV-demo,sbp+dbp,3114,15.2,9.54,694.6,9.44,0.1,0.6,1004.8
+MIMIC-IV-demo,hr+spo2,4073,13.5,6.96,218.5,7.77,-0.81,0.957,239.9
+MIMIC-IV-demo,hr+spo2+rr,3993,19.7,9.99,1282.3,10.32,-0.33,0.501,2135.2
+MIMIC-IV-demo,sbp+dbp+map,3081,22.6,13.98,1178.7,10.2,3.77,0.223,1759.8

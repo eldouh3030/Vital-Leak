@@ -4,15 +4,15 @@
  "fields": {
   "hr": {
    "kind": "int",
-   "size": 191
+   "size": 231
   },
   "spo2": {
    "kind": "int",
-   "size": 31
+   "size": 51
   },
-  "temp": {
-   "kind": "float",
-   "size": 81
+  "rr": {
+   "kind": "int",
+   "size": 71
   }
  },
  "exposures": [
@@ -22,7 +22,7 @@
    "inputs": [
     "hr",
     "spo2",
-    "temp"
+    "rr"
    ],
    "observer": "cloud",
    "ciphertext_seen": true,
