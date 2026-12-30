@@ -1,0 +1,22 @@
+{
+ "name": "Dual keyed HMAC mapped to blockchain (negative control)",
+ "ref": "AIP Conf Proc 2023, 10.1063/5.0150469",
+ "fields": {
+  "d": {
+   "kind": "int",
+   "size": 231
+  }
+ },
+ "exposures": [
+  {
+   "id": "E1",
+   "op": "hash",
+   "inputs": [
+    "d"
+   ],
+   "observer": "ledger",
+   "key": "secret",
+   "note": "DKHMAC with secret keys"
+  }
+ ]
+}

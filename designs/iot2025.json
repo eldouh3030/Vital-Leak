@@ -1,0 +1,20 @@
+{
+ "name": "Blockchain ledgers recording AI decisions in IoT",
+ "ref": "IoT 2025, 10.3390/iot6030037",
+ "fields": {
+  "x": {
+   "kind": "int"
+  }
+ },
+ "exposures": [
+  {
+   "id": "E1",
+   "op": "hash",
+   "inputs": [
+    "x"
+   ],
+   "observer": "ledger",
+   "note": "hash of input data on chain; data type not given"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "name": "Blockchain communication framework (SoutheastCon)",
+ "ref": "SoutheastCon 2025, 10.1109/SoutheastCon56624.2025.10971535",
+ "fields": {
+  "hr": {
+   "kind": "int",
+   "size": 231
+  },
+  "t": {
+   "kind": "int",
+   "size": 61
+  }
+ },
+ "exposures": [
+  {
+   "id": "E1",
+   "op": "hash",
+   "inputs": [
+    "hr",
+    "t"
+   ],
+   "observer": "ledger",
+   "note": "SHA-256(reading|timestamp|device ID); device ID public, timestamp within +-30 s of block time"
+  },
+  {
+   "id": "E2",
+   "op": "sign",
+   "inputs": [
+    "hr",
+    "t"
+   ],
+   "observer": "ledger",
+   "note": "signature opens to the same digest"
+  }
+ ]
+}

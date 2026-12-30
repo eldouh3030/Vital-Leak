@@ -1,0 +1,22 @@
+{
+ "name": "XOR-HMAC payload protection for medical MQTT (negative control)",
+ "ref": "ICWITE 2024, 10.1109/ICWITE59797.2024.10503309",
+ "fields": {
+  "d": {
+   "kind": "int",
+   "size": 231
+  }
+ },
+ "exposures": [
+  {
+   "id": "E1",
+   "op": "hash",
+   "inputs": [
+    "d"
+   ],
+   "observer": "broker",
+   "key": "secret",
+   "note": "HMAC with a secret key"
+  }
+ ]
+}

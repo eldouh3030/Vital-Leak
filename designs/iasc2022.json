@@ -1,0 +1,20 @@
+{
+ "name": "SLA-based secured data analytics (per-field hashing)",
+ "ref": "IASC 2022, 10.32604/iasc.2022.021920",
+ "fields": {
+  "field": {
+   "kind": "int"
+  }
+ },
+ "exposures": [
+  {
+   "id": "E1",
+   "op": "hash",
+   "inputs": [
+    "field"
+   ],
+   "observer": "cloud and chain",
+   "note": "each patient-data field hashed with SHA-256 for anonymity; field sizes not given"
+  }
+ ]
+}

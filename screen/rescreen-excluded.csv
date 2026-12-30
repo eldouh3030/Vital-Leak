@@ -1,0 +1,68 @@
+n,doi,abstract_call,note
+5,10.1109/icaiii69475.2026.11521805,out,pharma cold-chain temperature; not patient data
+6,10.3390/app16136584,out,intrusion detection federated learning artifacts
+15,10.34768/amcs-2023-0044,candidate-unclear,reconfigurable hashing and encryption in blockchain IoMT (audit #8)
+26,10.1063/5.0247265,candidate-no,hash of image or video file; not low-entropy
+34,10.1109/icesc70182.2026.11687529,candidate-no,hashed biometric templates; not low-entropy
+36,10.1109/icnsoc66817.2025.00126,candidate-no,image authenticity SHA-3 + ECC
+46,10.1016/j.jksuci.2022.12.020,candidate-unclear,hashing and encryption of each content item in remote health monitoring
+48,10.1109/jiot.2026.3699804,candidate-unclear,hash-based post-quantum signatures over thyroid biomarker data
+54,10.1002/cpe.7934,candidate-no,HMAC (keyed) in WBAN
+58,10.3390/math12193067,candidate-unclear,dynamic hashes in genesis block; EHR backed on chain
+60,10.1109/icriset64803.2025.11251583,out,IoT intrusion-aware framework; information encapsulated via SHA-256 and ECC
+62,10.1007/s42452-026-08950-1,candidate-no,SDE-HMAC (keyed) cross-chain healthcare
+70,10.1186/s40537-026-01391-y,candidate-unclear,input data hashed with chaotic map then homomorphic encryption
+72,10.1109/cicse70286.2026.11620867,out,electric power information
+73,10.1109/jbhi.2024.3408215,candidate-unclear,perceptual hash of medical data for rights confirmation
+75,10.1007/s12083-026-02260-4,candidate-no,full text: hash is over the AES ciphertext; fingerprint hashes cover device IDs only
+77,10.1016/j.rineng.2024.103528,candidate-unclear,dynamic hashes in genesis block securing EHR (same group as 58)
+80,10.1016/j.measen.2023.100760,candidate-unclear,packets hashed then encrypted
+81,10.1109/i-smac58438.2023.10290224,candidate-unclear,encrypting and hashing healthcare data in one process
+84,10.1109/icrito66076.2025.11241677,candidate-no,off-chain medical images referenced by hash
+87,10.1063/5.0072467,candidate-unclear,DDSA signatures with Merkle Patricia trie for EHR sharing
+89,10.1109/icraset63057.2024.10895399,candidate-unclear,reconfigurable hashing in blockchain (same model as 15)
+93,10.1016/j.rineng.2026.112011,candidate-unclear,hash-based integrity of stored payloads with ECC
+108,10.1109/jiot.2022.3196808,out,mobile crowdsensing
+111,10.1002/cpe.7363,suspected,encrypted EMRs in cloud and their hash values on blockchain
+117,10.1109/cict67193.2025.11398961,candidate-unclear,AES-256 + SHA-256 WBAN exchange
+119,10.22247/ijcna/2022/217707,candidate-unclear,hash and digital signature for privacy in smart healthcare
+128,10.1155/2024/6995202,candidate-unclear,"full text (partial, Wiley viewer): Whirlpool hash of features extracted from the file forms the access policy on Hyperledger; features not specified"
+133,10.1038/s41598-026-35014-6,confirmed-C4,"full text: unkeyed one-way hash of fingerprint features used as a global patient identifier, sent between hospital, community and government clouds; same patient always gives the same hash, so observers link visits (authors note linkage risk)"
+136,10.3390/electronics15040864,candidate-unclear,hashes of policy and decision trace on chain
+143,10.3390/app16157826,out,pasture management
+144,10.3390/s25247583,candidate-no,HMAC-SHA256 (keyed)
+148,10.33889/ijmems.2025.10.6.096,out,consensus protocol
+153,10.14569/ijacsa.2024.0150927,out,fertilizer dispensing
+154,10.1063/5.0150469,candidate-no,dual keyed HMAC (audit #5)
+156,10.1080/15376494.2025.2513058,candidate-unclear,SHA-256 Ethereum for fetal biomechanics data (audit #7)
+158,10.1109/tce.2026.3696410,suspected,hash values and signature data stored on consortium chain (FL for IoMT)
+164,10.1109/jbhi.2022.3157725,candidate-unclear,signature and hash for message integrity in FL for IoMT
+176,10.3389/fcomp.2026.1652980,candidate-unclear,blockchain hash validation in lung disease digital twin
+179,10.1177/18724981251372292,candidate-unclear,SHA-256 and smart contracts for healthcare data communication
+190,10.1109/nana66698.2025.00075,candidate-no,identifiers hashed with SHA-256 and salt (audit #35)
+211,10.1007/s12200-022-00028-1,candidate-unclear,hash function blinds data proof in public auditing of medical sensor data
+212,10.14445/22315381/ijett-v70i6p213,suspected,Merkle tree over sensitive attributes of patient data
+215,10.1109/icercs63125.2024.10895327,candidate-no,hash of ciphertext (audit #21)
+217,10.1109/ictbig68706.2025.11323865,candidate-unclear,hashed snapshots of predictions on chain
+224,10.32604/cmes.2026.087402,out,generic IoT smart spaces
+234,10.1186/s13677-026-00918-1,candidate-unclear,"full text: Merkle root of heartbeat data in block header via quantum hash; covers many beats, leaning no"
+235,10.1111/exsy.12978,candidate-unclear,Lamport Merkle signatures over IoT healthcare data
+238,10.3390/fi18020111,out,canine motion data (animal)
+240,10.1016/j.imu.2026.101773,candidate-unclear,hash-commitment integrity with AES-GCM payloads
+246,10.3390/s23146564,candidate-unclear,hash of sensor data checked at each intermediate node
+247,10.3233/thc-231895,candidate-no,hash of encrypted data on blockchain
+248,10.1109/iwcmc58020.2023.10182980,candidate-no,HMAC (keyed) blockchain for IoMT
+254,10.22266/ijies2025.1231.55,candidate-no,HMAC-SHA256 (keyed)
+256,10.1109/esai67033.2025.11438652,candidate-no,hash of EPR hidden inside X-ray watermark
+257,10.1109/iccsp68173.2026.11539389,suspected,record hashes in blockchain metadata for EHR
+277,10.54216/fpa.140220,candidate-unclear,hashes in data integrity blockchain
+278,10.1109/sin63213.2024.10871846,out,generic LoRaWAN
+293,10.1109/globecom48099.2022.10000801,candidate-unclear,IPFS storage with transaction hash on ledger
+295,10.1109/jiot.2019.2957747,candidate-no,perceptual image hash
+331,10.32604/cmc.2022.020614,candidate-unclear,tokens and tags with Pearson hashing for patient details
+335,10.1109/icsiot47925.2019.00006,candidate-unclear,Tiger hash for integrity of patient data
+339,10.1080/09720502.2020.1721714,candidate-unclear,combined data turned into RIPEMD hash code
+359,10.1109/smartiot.2019.00054,suspected,healthcare data aggregation with deduplication (C4)
+365,10.11591/ijeecs.v11.i1.pp256-262,candidate-unclear,ECC with signature hash function for health information in WBAN
+366,10.1109/icacite53722.2022.9823802,candidate-unclear,SHA-256 for collected big data
+370,10.1515/bmt-2019-0123,candidate-unclear,XOR hashing and encryption for medical data transmission

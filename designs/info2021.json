@@ -1,0 +1,30 @@
+{
+ "name": "Computable blockchain data sharing in IoT",
+ "ref": "Information 2021, 10.3390/info12020047",
+ "fields": {
+  "d": {
+   "kind": "int"
+  }
+ },
+ "exposures": [
+  {
+   "id": "E1",
+   "op": "hash",
+   "inputs": [
+    "d"
+   ],
+   "observer": "ledger",
+   "note": "H(d) of plaintext data on chain; data type not given"
+  },
+  {
+   "id": "E2",
+   "op": "sign",
+   "inputs": [
+    "d"
+   ],
+   "observer": "ledger",
+   "over": "ciphertext",
+   "note": "signature over ciphertext"
+  }
+ ]
+}

@@ -168,6 +168,13 @@ def check(design: dict) -> list[Finding]:
             out.append(Finding(e.id, cls, rule, "UNKNOWN", bits,
                                "guesswork of an input is unknown; the value is a public verifier"))
             continue
+        if e.op in ("det_tag", "equality_test") and not bits < PRACTICAL_BITS:
+            # Unkeyed deterministic tag over a hard-to-guess input: guessing fails,
+            # but equal inputs still give equal tags, so records can be linked.
+            out.append(Finding(e.id, "C4", "R6", "EQUALITY", bits,
+                               f"observer '{e.observer}' cannot guess {', '.join(e.inputs)}, "
+                               "but equal inputs give equal tags (linkage)"))
+            continue
         if bits < PRACTICAL_BITS:
             verdict = "LEAK"
         elif bits < SECURITY_BITS:

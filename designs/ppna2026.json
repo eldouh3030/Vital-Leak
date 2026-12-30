@@ -1,0 +1,22 @@
+{
+ "name": "Healthcare 4.0 IoMD mitigation (negative control)",
+ "ref": "PPNA 2026, 10.1007/s12083-026-02260-4",
+ "fields": {
+  "d": {
+   "kind": "int",
+   "size": 231
+  }
+ },
+ "exposures": [
+  {
+   "id": "E1",
+   "op": "hash",
+   "inputs": [
+    "d"
+   ],
+   "observer": "ledger",
+   "over": "ciphertext",
+   "note": "SHA-256 of AES-256 ciphertext anchored on chain"
+  }
+ ]
+}

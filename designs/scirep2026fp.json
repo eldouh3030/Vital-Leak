@@ -1,0 +1,21 @@
+{
+ "name": "Hybrid cloud patient admission (fingerprint hash identifier)",
+ "ref": "Sci Rep 2026, 10.1038/s41598-026-35014-6",
+ "fields": {
+  "fp": {
+   "kind": "blob",
+   "identifier": true
+  }
+ },
+ "exposures": [
+  {
+   "id": "E1",
+   "op": "det_tag",
+   "inputs": [
+    "fp"
+   ],
+   "observer": "community and government clouds",
+   "note": "unkeyed one-way hash of fingerprint features used as global patient ID"
+  }
+ ]
+}

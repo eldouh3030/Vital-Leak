@@ -1,0 +1,631 @@
+n,DOI,Title,Year,Source title
+1,10.1109/ACCESS.2026.3745640,Adaptive Edge Caching and Routing in Named Data Networking of Things Using Contextual Bandits and SDN Controllers,2026,IEEE Access
+2,10.1007/978-3-032-23453-7_12,A Lightweight Authentication Protocol for Resource-Constrained WBAN,2026,"Lecture Notes of the Institute for Computer Sciences, Social-Informatics and Telecommunications Engineering, LNICST"
+3,10.7717/peerj-cs.3399,Design of a lightweight and secure remote user authentication and key agreement protocols for internet of drones environment,2026,PeerJ Computer Science
+4,10.1109/ICISCN67954.2026.11566409,Adaptive Hybrid Lightweight Cryptography-Based Secure Communication Framework for IoT Networks,2026,"2026 2nd International Conference on Intelligent Systems and Computational Networks, ICISCN 2026"
+5,,Internet of Things Protocols for Context-Aware Anonymity Authentication with an Emphasis on E-Health Applications,2023,"Proceedings of the 17th INDIACom; 2023 10th International Conference on Computing for Sustainable Global Development, INDIACom 2023"
+6,10.1016/j.vlsi.2026.102779,A novel image cryptosystem for FPGA based on 8-bit pseudorandom number generator with enhanced chaos and SHA-256,2026,Integration
+7,10.1109/INCSST64791.2025.11210305,Secure Data Transmission in Industrial IoT: A Cryptography-Based Encryption-Decryption Scheme for Manufacturing Systems,2025,"2025 International Conference on Smart and Sustainable Technology, INCSST 2025"
+8,10.1007/s11042-023-17362-x,An efficient framework for authentication and blockchain authorization of secured healthcare information using hpcsg- rotdf-slorb and dhsk-decc,2024,Multimedia Tools and Applications
+9,10.1080/23311916.2026.2678666,TrustHealth-FL: Federated learning-based secure authentication and data integrity framework for healthcare applications,2026,Cogent Engineering
+10,10.1142/S0218126622500104,Storage and Proximity Management for Centralized Personal Health Records Using an IPFS-Based Optimization Algorithm,2022,"Journal of Circuits, Systems and Computers"
+11,10.1007/s10586-025-05537-0,A secure framework for IoT-based medical sensors data using homomorphic elliptic curve cryptography,2025,Cluster Computing
+12,10.1007/s42979-024-03307-0,Artificial Intelligence Based Security Improvement in Medical-IoT Health Care System Using Generative Deep Belief Neural Network,2024,SN Computer Science
+13,10.1002/dac.5992,Seamless healthcare access: An efficient solution to access medical data using Internet of Things based multimedia communication,2025,International Journal of Communication Systems
+14,10.18267/j.aip.233,Interoperable IoRT for Healthcare: Securing Intelligent Systems with Decentralized Blockchain,2024,Acta Informatica Pragensia
+15,10.1109/ICCIST67338.2025.11438760,A Lightweight Blockchain-Integrated Mutual Authentication Scheme for Secure IoT Communications,2025,"Proceedings of the 2025 International Conference on Computational Innovations and Sustainable Technologies, ICCIST 2025"
+16,10.1007/s13204-021-01984-4,Securing IoT-based healthcare systems from counterfeit medicine penetration using Blockchain,2023,Applied Nanoscience (Switzerland)
+17,10.1063/5.0247265,How Blockchain Can be Used for Verifying the Authenticity of Video/Image,2025,AIP Conference Proceedings
+18,10.1109/Trustcom66490.2025.00293,Verifiable Outsourced CP-ABE with Authority Audit for Public Computing Devices,2025,"Proceedings of the IEEE International Conference on Trust, Security and Privacy in Computing and Communications, TrustCom"
+19,10.1007/s13755-024-00306-6,Explainable federated learning scheme for secure healthcare data sharing,2024,Health Information Science and Systems
+20,10.1007/s11042-023-17643-5,A blockchain-based security system with light cryptography for user authentication security,2024,Multimedia Tools and Applications
+21,10.1007/978-981-99-9811-1_51,"Interactive Learning for Patient Care: Blockchain Ingrained Electronic Health Record Management System with Patient Control, Data Quality and Security Assurance",2024,Lecture Notes in Networks and Systems
+22,10.1109/ICCICA67008.2025.11337680,A Blockchain-Based Security Framework for IoT-Enabled Healthcare Systems,2025,"Proceedings of 2nd International Conference on Computational Intelligence and Computing Applications, ICCICA 2025"
+23,10.1109/ICIMIA67127.2025.11200943,Post Quantum Secure Blockchain Model using Lattice Cryptography and Computational Time Consensus in Cloud Systems,2025,"Proceedings of the 4th International Conference on Innovative Mechanisms for Industry Applications, ICIMIA 2025"
+24,10.34768/amcs-2023-0044,IMPROVING SECURITY PERFORMANCE OF HEALTHCARE DATA IN THE INTERNET OF MEDICAL THINGS USING A HYBRID METAHEURISTIC MODEL,2023,International Journal of Applied Mathematics and Computer Science
+25,10.15157/IJITIS.2025.8.4.1082-1112,Digital Signatures in the Modern Era: A Review of Cryptographic Progress and Post-Quantum Challenges,2025,International Journal of Innovative Technology and Interdisciplinary Sciences
+26,10.1109/ICEEE62185.2024.10779250,Wireless Body Area Network Authentication Using Lightweight Security Protocol,2024,"2024 11th International Conference on Electrical and Electronics Engineering, ICEEE 2024"
+27,10.3390/sci8010013,A Blockchain-Based Framework for Secure Healthcare Data Transfer and Disease Diagnosis Using FHM C-Means and LCK-CMS Neural Network,2026,Sci
+28,10.1117/1.JEI.33.5.053054,Secure multimodal biometric authentication framework with perceptual hashing and lightweight cryptography,2024,Journal of Electronic Imaging
+29,10.1007/s11042-023-16777-w,Blockchain-based color medical image cryptosystem for industrial Internet of Healthcare Things (IoHT),2025,Multimedia Tools and Applications
+30,10.1007/s43926-026-00548-8,A scientometric and bibliometric analysis of three decades of global robotics and Internet of Things research trends and intellectual structure,2026,Discover Internet of Things
+31,10.3390/informatics11020033,QUMA: Quantum Unified Medical Architecture Using Blockchain,2024,Informatics
+32,10.14569/IJACSA.2024.0150894,Securing RPL Networks with Enhanced Routing Efficiency with Congestion Prediction and Load Balancing Strategy,2024,International Journal of Advanced Computer Science and Applications
+33,10.1007/s44443-025-00140-0,A quantum-resilient lattice-based security framework for internet of medical things in healthcare systems,2025,Journal of King Saud University - Computer and Information Sciences
+34,10.1109/ICAIII69475.2026.11521805,Cyber-Resilient Cold Chain Monitoring for Temperature-Sensitive Pharmaceuticals,2026,"2026 International Conference on AI Innovations and Industry, ICAIII 2026 - Conference Proceedings"
+35,10.1038/s41598-025-85539-5,An efficient medical data encryption scheme using selective shuffling and inter-intra pixel diffusion IoT-enabled secure E-healthcare framework,2025,Scientific Reports
+36,10.1109/JIOT.2025.3633318,Digital Twin-Enabled Context-Aware Authentication Protocol for IoT-Based Healthcare Applications,2026,IEEE Internet of Things Journal
+37,10.1016/j.jestch.2024.101887,RELAKA: Robust ECC based Privacy Preserving Lightweight Authenticated Key Agreement protocol for healthcare applications,2024,"Engineering Science and Technology, an International Journal"
+38,10.3390/app16136584,Publicly Auditable Zero-Trust Federated Learning for Privacy-Preserving Intrusion Detection in Implantable Medical Device Ecosystems,2026,Applied Sciences (Switzerland)
+39,10.1109/ACCESS.2024.3502250,Physical-Unclonable-Function-Based Secure and Anonymous User Authentication for Smart Homes,2024,IEEE Access
+40,10.3233/WEB-220104,A secure authentication protocol for healthcare service in IoT with Q-net based secret key generation,2023,Web Intelligence
+41,10.1109/ICESC70182.2026.11687529,A Deep Multimodal Biometric Authentication and Access Control Framework for Healthcare Systems using Blockchain,2026,"7th International Conference on Electronics and Sustainable Communication Systems, ICESC 2026 - Proceedings"
+42,10.1186/s12877-026-08096-0,Older adults’ participation and experiences in design thinking for AI-driven assistive technology: a scoping review,2026,BMC Geriatrics
+43,10.1109/ICCIAA68481.2026.11543811,"EV-ProveBox: A Dynamic, Renewable, and Provenance-Aware S-Box Framework for Secure Healthcare IoT Encryption",2026,"2026 2nd International Conference on Computational Intelligence Approaches and Applications, ICCIAA 2026 - Proceedings"
+44,10.53759/7669/jmc202505124,DI CVD TRI Layer CX Classifier for Secure IoT Enabled Risk Prediction Model,2025,Journal of Machine and Computing
+45,10.1016/j.sysarc.2024.103222,A revocable and comparable attribute-based signature scheme from lattices for IoMT,2024,Journal of Systems Architecture
+46,10.3390/app13031424,Towards a Provably Secure Authentication Protocol for Fog-Driven IoT-Based Systems,2023,Applied Sciences (Switzerland)
+47,10.1016/j.fraope.2026.100777,Blockchain-enabled wireless body area networks security from DDoS attacks using soft computing algorithms,2026,Franklin Open
+48,10.1080/03772063.2026.2625875,Improved Mutual Authentication in the Quantum Key Agreement through the HMAC-augmented BB84 Scheme in WBSN Architecture,2026,IETE Journal of Research
+49,10.1109/ICoICI65217.2025.11252633,Quantum-Resistant Cloud Blockchain Scalability using Federated Multi-Signature Aggregation and Adaptive BLS Digital Signatures,2025,"Proceedings of 3rd International Conference on Intelligent Cyber Physical Systems and Internet of Things, ICoICI 2025"
+50,10.1109/ICISC65841.2025.11187793,A Hybrid Lightweight Security Framework for IoT Devices using Quantum-Inspired Hashing and Adaptive Key Exchange,2025,"Proceedings of the 9th International Conference on Inventive Systems and Control, ICISC 2025"
+51,10.1109/ICCCNT61001.2024.10726219,A Hybrid Cryptographic Protocol for Secure and Efficient Data Transmission for Wireless Body Area Network,2024,"2024 15th International Conference on Computing Communication and Networking Technologies, ICCCNT 2024"
+52,10.1007/978-981-96-3284-8_28,"Securing the Internet of Things: Innovations in Lightweight Cryptography, and Key Management",2025,Lecture Notes in Networks and Systems
+53,10.1016/j.iot.2023.100958,"Secure IoT-enabled sharing of digital medical records: An integrated approach with reversible data hiding, symmetric cryptosystem, and IPFS",2023,Internet of Things (Netherlands)
+54,10.1109/ICNSoC66817.2025.00126,Ensuring Authenticity and Confidentiality in Images using SHA-ECC Fusion,2025,"Proceedings - 2025 2nd International Conference on Networks and Soft Computing, ICNSoC 2025"
+55,10.3390/math12193067,Cutting-Edge Amalgamation of Web 3.0 and Hybrid Chaotic Blockchain Authentication for Healthcare 4.0,2024,Mathematics
+56,10.1002/cpe.7934,Hash message authentication codes for securing data in wireless body area networks,2024,Concurrency and Computation: Practice and Experience
+57,10.1016/j.sasc.2026.200448,Block lightweight encryption scheme for securing internet of things data and information,2026,Systems and Soft Computing
+58,10.1007/s10791-025-09876-9,A hybrid encryption model for medical image security in IoT healthcare,2025,Discover Computing
+59,10.1109/TIM.2024.3481537,FROMFusion: Fast and Robust On-Manifold Dense Reconstruction for Low-Cost Wheeled Robots,2024,IEEE Transactions on Instrumentation and Measurement
+60,10.3390/s23031122,An Improved Lightweight User Authentication Scheme for the Internet of Medical Things,2023,Sensors
+61,10.1109/ACCESS.2024.3432610,UAVs and Blockchain Synergy: Enabling Secure Reputation-Based Federated Learning in Smart Cities,2024,IEEE Access
+62,10.1080/19393555.2024.2399515,ECDSA-secured blockchain architecture for interoperable healthcare in the Internet of Robotic Things (IoRT),2026,Information Security Journal
+63,10.1016/j.imavis.2026.106113,FedOwner: Protecting image classification models using black-box and white-box watermarking,2026,Image and Vision Computing
+64,10.1109/JIOT.2025.3561892,Provably Secure Authenticated Key-Management Mechanism for e-Healthcare Environment,2025,IEEE Internet of Things Journal
+65,10.32604/cmes.2025.061178,LMSA: A Lightweight Multi-Key Secure Aggregation Framework for Privacy-Preserving Healthcare AIoT,2025,CMES - Computer Modeling in Engineering and Sciences
+66,10.1109/JIOT.2026.3699804,NeuroThyroid-PQC: A Multivariate Post-Quantum and Hash-Based Cryptographic Framework for Real-Time Numerical Thyroid Biomarker Anomaly Detection in IoMT,2026,IEEE Internet of Things Journal
+67,10.18517/ijaseit.13.2.16999,Hybrid Centralized Peer to Peer Architecture for Resource Discovery and Secure Communication in Internet of Things,2023,"International Journal on Advanced Science, Engineering and Information Technology"
+68,10.18267/j.aip.256,Blockchain Approach for Healthcare Using Fog Topology and Lightweight Consensus,2025,Acta Informatica Pragensia
+69,10.1007/978-981-96-8350-5_3,State of Art for Blockchain on Internet of Military Things,2026,Lecture Notes in Networks and Systems
+70,10.3837/tiis.2026.02.008,PSO-GWO Optimized Encryption Algorithm for Secure Medical Image Transmission in IoT-Cloud Healthcare Systems,2026,KSII Transactions on Internet and Information Systems
+71,10.1109/JIOT.2024.3387934,BCAE: A Blockchain-Based Cross Domain Authentication Scheme for Edge Computing,2024,IEEE Internet of Things Journal
+72,10.1007/978-981-97-2614-1_7,Secured Authentication Scheme for E-Healthcare in SIoT Using ECC and Improved Hash Function,2024,Lecture Notes in Networks and Systems
+73,10.58346/JOWUA.2023.I1.001,Improved Secure IoTs-Based Visual Computing with Image Processing and Artificial Intelligence Techniques for Accurate Predicting of Novel COVID,2023,"Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications"
+74,10.3389/fbloc.2025.1495984,Improved blockchain-based ECDSA batch verification scheme,2025,Frontiers in Blockchain
+75,10.1016/j.jksuci.2022.12.020,Security paradigm for remote health monitoring edge devices in internet of things,2023,Journal of King Saud University - Computer and Information Sciences
+76,10.1016/j.comcom.2022.09.021,A user-centric privacy-preserving authentication protocol for IoT-AmI environments,2022,Computer Communications
+77,10.3390/computers15030144,Scalable IoT-Based Architecture for Continuous Monitoring of Patients at Home: Design and Technical Validation,2026,Computers
+78,10.1007/s44443-025-00284-z,A novel image encryption scheme using 3D chaotic maps with Josephus permutation and dynamic diffusion,2025,Journal of King Saud University - Computer and Information Sciences
+79,10.3390/s26010313,A Secure and Efficient Authentication Scheme with Privacy Protection for Internet of Medical Things,2026,Sensors
+80,10.32604/cmc.2025.070030,An Improved Blockchain-Based Cloud Auditing Scheme Using Dynamic Aggregate Signatures,2026,"Computers, Materials and Continua"
+81,10.1109/ICRISET64803.2025.11251583,G-SAE: A Hybrid Autoencoder-Blockchain Framework for Intrusion-Aware Secure IoT Healthcare Data Transmission,2025,"Proceedings - 2025 International Conference on Recent Innovation in Science Engineering and Technology, ICRISET 2025"
+82,10.1016/j.bcra.2025.100331,A secure authorization in multi-WSN based on Blockchain_SecAuth approach for secure data communication,2026,Blockchain: Research and Applications
+83,10.1007/s42452-026-08950-1,IoT and blockchain technologies-enabled cross-chain verification for secure and smart healthcare system using SDE-HMAC,2026,Discover Applied Sciences
+84,10.1080/01969722.2022.2137644,An Efficient and Secure Authentication Protocol with Deep Learning Based Key Generation toward Securing Healthcare Data in IoT,2024,Cybernetics and Systems
+85,10.1016/j.jisa.2022.103259,A secure and lightweight anonymous mutual authentication scheme for wearable devices in Medical Internet of Things,2022,Journal of Information Security and Applications
+86,10.1109/JIOT.2025.3592790,Secure and Efficient Cross-Modal Data Retrieval in Internet of Things,2025,IEEE Internet of Things Journal
+87,10.1109/TDSC.2023.3325907,GDPR-Compliant Personal Health Record Sharing Mechanism with Redactable Blockchain and Revocable IPFS,2024,IEEE Transactions on Dependable and Secure Computing
+88,10.3389/fncom.2025.1591972,Enhancing medical image privacy in IoT with bit-plane level encryption using chaotic map,2025,Frontiers in Computational Neuroscience
+89,10.1177/20552076251380065,Identifying digital phenotypes of risk for Alzheimer's disease and related dementia among Hispanic/Latino persons living in the United States: A protocol for a prospective quantitative study,2025,Digital Health
+90,10.1007/978-981-96-4543-5_23,Optimizing IoT Systems with Blockchain: A Comprehensive Framework for Security and Efficiency,2025,Lecture Notes in Networks and Systems
+91,10.1007/978-3-032-06674-9_28,Secure and Cost-Effective IoT-Based Water Quality Monitoring Framework,2026,Lecture Notes in Networks and Systems
+92,10.1109/ICESC60852.2024.10690035,A Novel Wireless Secure Body Area Network Layer Protocol for Secured Patient Data Transmission,2024,"5th International Conference on Electronics and Sustainable Communication Systems, ICESC 2024 - Proceedings"
+93,10.1109/ICMSCI62561.2025.10893978,A High-Speed Compression and Secure Authentication Framework for Data Sharing Cloud-Enabled Big Data Environments,2025,"Proceedings of the International Conference on Multi-Agent Systems for Collaborative Intelligence, ICMSCI 2025"
+94,10.3390/s26165246,Component-Level Contributions of Retrieval-Augmented LLM Post-Processing in Streaming Anomaly Detection: A Matched-Operating-Point Case Audit,2026,Sensors
+95,10.1109/IWCMC69287.2026.11580113,An Efficient Quantum Signature Scheme for Secure Wireless Communications in IoT Networks,2026,"2026 International Wireless Communications and Mobile Computing Conference, IWCMC 2026"
+96,10.23939/mmc2026.03.819,Scalable and robust multi-factor authentication mechanism based on ecc for iot devices; [Масштабований та вiдмовостiйкий механiзм багатофакторної автентифiкацiї на основi ECC для пристроїв IoT],2026,Mathematical Modeling and Computing
+97,10.1002/cpe.70087,Energy-Efficient Blockchain-Based Secure Model to Share Medical Data Using Mobile Edge Computing,2025,Concurrency and Computation: Practice and Experience
+98,10.3390/fi16020066,Energy-Efficient De-Duplication Mechanism for Healthcare Data Aggregation in IoT,2024,Future Internet
+99,10.1007/s44443-026-01053-2,MST-HDQ: Multi-Scale temporal hash discriminative quantization for wearable sensor sequence recognition,2026,Journal of King Saud University - Computer and Information Sciences
+100,10.1016/j.engappai.2023.107156,Novel framework based on ensemble classification and secure feature extraction for COVID-19 critical health prediction,2023,Engineering Applications of Artificial Intelligence
+101,10.1007/s43926-025-00107-7,Application of intelligent Internet of Things technology in the security monitoring system of power Internet of Things network,2025,Discover Internet of Things
+102,10.1109/TCE.2025.3569904,Post-Quantum Cryptography (PQC) for IoT-Consumer Electronics Devices Integrated with Deep Learning,2025,IEEE Transactions on Consumer Electronics
+103,10.1109/ICRITO66076.2025.11241677,Holistic Evaluation of Distributed Ledger(Blockchain) Technology in Healthcare and Advanced Methods for Medical Image Storage,2025,"2025 12th International Conference on Reliability, Infocom Technologies and Optimization ,Trends and Future Directions, ICRITO 2025"
+104,10.1038/s41598-024-71682-y,Fog-assisted de-duplicated data exchange in distributed edge computing networks,2024,Scientific Reports
+105,10.1109/ACDSA67686.2026.11468188,AccuLog: Audit-Path-Based Recovery System for Efficient and Verifiable Logging,2026,"International Conference on Artificial Intelligence, Computer, Data Sciences, and Applications, ACDSA 2026"
+106,10.1007/978-3-031-71464-1_14,Secret Sharing Based Key Agreement Protocol for Body Area Networks,2025,Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 
+107,10.1016/j.iot.2023.101041,Lightweight encryption with data and device integrity using NLFSR and PUF for the Internet of Medical Things,2024,Internet of Things (Netherlands)
+108,10.17762/ijritcc.v11i6.7786,An Adaptive Blockchain based Three-Tier Architecture in Fog based IoT for Personal Healthcare Data Application,2023,International Journal on Recent and Innovation Trends in Computing and Communication
+109,10.1007/s00500-021-06512-8,ECC-based lightweight authentication and access control scheme for IoT E-healthcare,2022,Soft Computing
+110,10.1007/s44196-026-01181-7,A Modified Chaos-Driven Enhanced Cryptographic Framework for Lightweight and Robust IoT Security in Resource-Constrained Devices,2026,International Journal of Computational Intelligence Systems
+111,10.1109/JIOT.2024.3445375,Provably Secure Anti-Phishing Scheme for Medical Information in Smart Healthcare,2024,IEEE Internet of Things Journal
+112,10.12720/jait.16.12.1706-1723,Analysis of External Factors on the Performance of Cryptographic Algorithms in Medical Systems Based on ESP32,2025,Journal of Advances in Information Technology
+113,10.1109/I-SMAC65734.2025.11597808,Smart Contract-Driven Security Architecture for IoT Healthcare Using Blockchain and Hashgraph,2025,"Proceedings of the 9th International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud), I-SMAC 2025"
+114,10.1016/j.measen.2023.100760,Fork-Hook encryption policy based secured Data Centric Routing Gateway for proactive trust ware data transmission in WBSN,2023,Measurement: Sensors
+115,10.1109/CICSE70286.2026.11620867,Method for Distributed Data Security Sharing and Recovery of Electric Power Information System,2026,"Proceedings of 2026 International Conference on Computer Intelligence and Software Engineering, CICSE 2026"
+116,10.1109/JBHI.2024.3408215,XAI Driven Intelligent IoMT Secure Data Management Framework,2026,IEEE Journal of Biomedical and Health Informatics
+117,10.1002/ett.70057,Development of Heuristic Strategy With Hybrid Encryption for Energy Efficient and Secure Data Storage Scheme in Blockchain-Based Mobile Edge Computing,2025,Transactions on Emerging Telecommunications Technologies
+118,10.1007/978-981-99-9811-1_24,SLMA: Secure and Lightweight Mutual Authentication Scheme for IoT-Based Healthcare,2024,Lecture Notes in Networks and Systems
+119,10.1007/s10207-024-00906-z,An enhanced and verifiable lightweight authentication protocol for securing the Internet of Medical Things (IoMT) based on CP-ABE encryption,2024,International Journal of Information Security
+120,10.1007/s10586-025-05423-9,HM-6G+: A Secure Real-time E-healthcare Monitoring Framework using Smart-contract over 6G Tactile-internet,2025,Cluster Computing
+121,10.1108/IJPCC-06-2021-0144,A lightweight and flexible mutual authentication and key agreement protocol for wearable sensing devices in WBAN,2024,International Journal of Pervasive Computing and Communications
+122,10.1049/cps2.70022,Modelling a Reliable Multimedia Transmission Approach for Medical Wireless Sensor Networks,2025,IET Cyber-Physical Systems: Theory and Applications
+123,10.51483/IJAIML.6.5s.2026.406-417,An Enhanced Secure Framework For Authentication And Post-Quantum Homomorphic Encryption Using A Hybrid ECC Approach For Iot-Based Medical Sensor Data,2026,International Journal of Artificial Intelligence and Machine Learning
+124,10.1109/JIOT.2022.3162499,A Redactable Blockchain Framework for Secure Federated Learning in Industrial Internet of Things,2022,IEEE Internet of Things Journal
+125,10.1109/SoutheastCon51012.2023.10115208,Towards A Secured SCADA Architecture: A DNP3 Test Case,2023,Conference Proceedings - IEEE SOUTHEASTCON
+126,10.1109/ICRISET64803.2025.11252516,An Optimized Key Distribution Protocol to Perform Secure Wireless Data Transmission in Heterogeneous WSN Environment,2025,"Proceedings - 2025 International Conference on Recent Innovation in Science Engineering and Technology, ICRISET 2025"
+127,10.1063/5.0126155,Multitier security for IoMT using HECC with DSA in cloud environment,2023,AIP Conference Proceedings
+128,10.1007/s11227-026-08339-2,Modified Ascon for improved healthcare data security with quantum key distribution,2026,Journal of Supercomputing
+129,10.1109/TCE.2025.3547264,Certificate-Less Healthcare Signature Scheme for Secure Consumer Technology-Centric Wireless Medical Sensor Devices,2025,IEEE Transactions on Consumer Electronics
+130,10.1007/978-981-96-5238-9_18,Simple and Secure Reversible Watermarking for Medical Data in Wireless Sensor Networks,2025,Lecture Notes in Networks and Systems
+131,10.1016/j.rineng.2024.103528,A novel integration of Web 3.0 with hybrid chaotic-hippo-optimized Blockchain framework for healthcare 4.0,2024,Results in Engineering
+132,10.1016/j.comnet.2024.110500,Tiger Tally: A secure IoT data management approach based on redactable blockchain,2024,Computer Networks
+133,10.3233/IDT-220132,Software-driven secure framework for mobile healthcare applications in IoMT,2023,Intelligent Decision Technologies
+134,10.1109/JSYST.2022.3198098,Provable Multiple-Copy Integrity Auditing Scheme for Cloud-Based IoT,2023,IEEE Systems Journal
+135,10.1109/LNET.2025.3563434,Post-Quantum Secure Blockchain-Based Federated Learning Framework for Healthcare Analytics,2025,IEEE Networking Letters
+136,10.1002/dac.70297,An Efficient-Secure Patient Authentication Framework Using Wireless Body Sensor Networks in the Healthcare System,2025,International Journal of Communication Systems
+137,10.1002/ett.4716,Lightweight and efficient privacy-preserving mutual authentication scheme to secure Internet of Things-based smart healthcare,2023,Transactions on Emerging Telecommunications Technologies
+138,10.5109/6793674,Using Artificial Intelligence (AI) and Internet of Things (IoT) for Improving Network Security by Hybrid Cryptography Approach,2023,Evergreen
+139,10.1186/s40537-026-01391-y,Blockchain with improved deep residual shrinking network for ensuring cybersecurity in IoT-driven healthcare systems,2026,Journal of Big Data
+140,,SECURE BROADCAST COMMUNICATION IN SENSOR NETWORKS: FORTIFYING THE KD AUTHENTICATION PROTOCOL,2025,Journal of Theoretical and Applied Information Technology
+141,10.1145/3833541.3833785,Integration and Evolution: A Knowledge Map Analysis of 40 Years of Research on Traditional Chinese Medicine Intervention in Short Track Speed Skating (1986-2026),2026,"Proceedings of 2026 3rd International Conference on Digital Society and Artificial Intelligence, DSAI 2026"
+142,10.1038/s41598-025-32877-z,Lightweight image encryption for wireless sensor networks using optimized elliptic curve and fuzzy logic,2026,Scientific Reports
+143,10.1109/ICRASET63057.2024.10895399,A Blockchain-Based Secure Communication Framework For IOMT With Improved Security Via Hybrid Metaheuristic Models,2024,"IEEE International Conference on Recent Advances in Science and Engineering Technology, ICRASET 2024"
+144,10.1063/5.0072467,Blockchain meets healthcare: Architecture for secure data sharing in unobtrusive medical applications,2022,AIP Conference Proceedings
+145,10.1007/s12083-026-02260-4,Cyber attacks mitigation strategies for healthcare 4.0 using blockchain,2026,Peer-to-Peer Networking and Applications
+146,10.1109/I-SMAC58438.2023.10290224,Efficient Data Encryption and Signature Generation Scheme for Resource-Constrained IoT Environments,2023,"7th International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud), I-SMAC 2023 - Proceedings"
+147,10.1109/ICAECCS68240.2025.11384754,A Secure Smart Farming: Lightweight Confidentiality and Integrity for UAV Communications in FANET,2025,"2025 2nd International Conference on Advances in Electronics, Control and Communication Systems, ICAECCS 2025"
+148,10.1016/j.ast.2026.112370,Detecting subtle deviations in QAR (Quick Access Recorder) data: An integrated methodology of Perceptual Hashing and Shannon Entropy (PHASE),2026,Aerospace Science and Technology
+149,10.1186/s13677-025-00833-x,Edge computing-enabled scalable health training log analysis with locality-sensitive hashing for similarity search,2026,Journal of Cloud Computing
+150,10.1016/j.rineng.2026.112011,Tamper-resilient edge IoMT remote healthcare monitoring with rotational liquid neural network tamper detection and distributed encrypted record store payload protection,2026,Results in Engineering
+151,10.3390/s26092605,PhysioKey: Edge-AI-Driven Physiological Key Agreement for Secure Body Area Networks,2026,Sensors
+152,10.1109/ICAEE53772.2022.9962096,Lightweight Authentication Schemes for Internet of Medical Things,2022,"2022 2nd International Conference on Advanced Electrical Engineering, ICAEE 2022"
+153,10.1109/JIOT.2024.3493419,Many-to-One Lightweight Batch Authentication Key Agreement for Wireless Body Area Networks,2025,IEEE Internet of Things Journal
+154,10.1109/ACCESS.2024.3458424,An Offline Direct Authentication Scheme for the Internet of Medical Things Based on Elliptic Curve Cryptography,2024,IEEE Access
+155,10.1016/j.smhl.2022.100355,Privacy conserving authenticated key settlement approach for remote users in IoT based Telecare Medicine information system,2022,Smart Health
+156,10.1109/ICSETI67678.2026.11636698,Mobile Agents Authentication in Healthcare System Based on Stern Brocot Tree,2026,"2026 International Conference on Sustainable Engineering and Technology Innovations, ICSETI 2026"
+157,10.1007/s41870-025-02884-4,GWOCS: an adaptive hybrid framework for duplicate data removal in cloud systems,2025,International Journal of Information Technology (Singapore)
+158,10.1016/j.comnet.2025.111212,Lightweight authenticated key agreement scheme for IoMT network using generalized Chinese Remainder Theorem,2025,Computer Networks
+159,10.1109/JBHI.2021.3112693,On the Design of Blockchain-Based ECDSA With Fault-Tolerant Batch Verification Protocol for Blockchain-Enabled IoMT,2022,IEEE Journal of Biomedical and Health Informatics
+160,10.1002/cpe.8213,Enhancing healthcare security: Time-based authentication for privacy-preserving IoMT sensor monitoring framework leveraging blockchain technology,2024,Concurrency and Computation: Practice and Experience
+161,10.1109/JIOT.2025.3641841,HHB-FL: Privacy-Preserving Federated Learning via Hierarchical Encryption and Blockchain for Maritime IoT,2026,IEEE Internet of Things Journal
+162,10.3389/fmed.2026.1867924,Global trends and hotspots in diabetes and hearing loss: a 20-year systematic bibliometric study,2026,Frontiers in Medicine
+163,10.2174/0126662558274597231204114801,ILAPU-Q: An Improved Lightweight Authentication Protocol for IoT Based on U-quark Hash Function,2024,Recent Advances in Computer Science and Communications
+164,10.1109/ICBCTIS64495.2024.00049,An Identity Authentication Protocol for Wireless Body Area Network Based on PUF,2024,"Proceedings - 2024 4th International Conference on Blockchain Technology and Information Security, ICBCTIS 2024"
+165,10.2196/79052,Securing Federated Learning With Blockchain in the Medical Field: Systematic Literature Review,2026,Journal of Medical Internet Research
+166,10.1109/ICTAS59620.2024.10507126,An Extension to the Lightweight Blockchain Scheme for Some Cases of Internet of Things Systems : A protocol for secure transferring IoT sensors between edge nodes,2024,"2024 Conference on Information Communication Technology and Society, ICTAS 2024 - Proceedings"
+167,10.22247/ijcna/2022/217707,Privacy-Preserving Mechanism to Secure IoT-Enabled Smart Healthcare System in the Wireless Body Area Network,2022,International Journal of Computer Networks and Applications
+168,10.1145/3789688,Wonderwall: A Virtual-to-Real Foundation Model for IMU-based HAR,2026,"Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies"
+169,10.21817/indjcse/2022/v13i2/221302010,A HYBRID SECURITY FRAMEWORK FOR MEDICAL DATA IN IOT APPLICATIONS,2022,Indian Journal of Computer Science and Engineering
+170,10.1016/j.procs.2025.01.061,Light Weight Authentication of Devices in Wireless Sensor Network,2025,Procedia Computer Science
+171,10.1109/AICCSA66935.2025.11315224,Hash-based Threshold Group RFID Authentication Protocol for Medical IoT Applications,2025,"Proceedings of IEEE/ACS International Conference on Computer Systems and Applications, AICCSA"
+172,10.1016/j.compeleceng.2022.107991,A Novel Hybrid Encryption Method to Secure Healthcare Data in IoT-enabled Healthcare Infrastructure,2022,Computers and Electrical Engineering
+173,10.1109/JIOT.2026.3686656,Edge-Assisted Zero-Trust Post-Quantum Authentication Framework for Medical IoT,2026,IEEE Internet of Things Journal
+174,10.1007/978-981-95-6853-6_34,Blockchain-Based Secure Communication Protocols in Healthcare IoT,2026,Lecture Notes in Electrical Engineering
+175,10.3390/s23136104,Smart Wireless Sensor Technology for Healthcare Monitoring System Using Cognitive Radio Networks,2023,Sensors
+176,10.1109/ICSCSA69367.2026.11708184,A Secure and Lightweight ECC-based Authentication Framework for IoT environment,2026,"Proceedings - 6th International Conference on Soft Computing for Security Applications, ICSCSA 2026"
+177,10.1109/JIOT.2022.3196808,P2SIM: Privacy-Preserving and Source-Reliable Incentive Mechanism for Mobile Crowdsensing,2022,IEEE Internet of Things Journal
+178,10.1007/978-3-031-76934-4_23,"Post Quantum Lightweight OWF Candidates: Based on Theoretically Secure Primitives: Xors, Error Detection Codes, Permutations, Polynomials, Interaction, and Nesting (Short Version)",2025,Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 
+179,10.54216/JISIoT.120109,Zero Trust-Based Blockchain Based IoT Security with Consensus and Access Control Framework,2024,Journal of Intelligent Systems and Internet of Things
+180,10.13328/j.cnki.jos.007426,Secure and Efficient Fine-grained Statistical Analysis and Verifiable Data Aggregation Scheme Based on TEE; [基于 TEE 安全高效的细粒度统计分析与可验证数据聚合方案],2026,Ruan Jian Xue Bao/Journal of Software
+181,10.1002/cpe.7363,An effective blockchain-based smart contract system for securing electronic medical data in smart healthcare application,2022,Concurrency and Computation: Practice and Experience
+182,10.1109/CICT67193.2025.11398961,Design and Simulation of Secure Low-Latency Communication Framework for WBAN,2025,"2025 IEEE 9th International Conference on Information and Communication Technology, CICT 2025"
+183,10.1016/j.iot.2026.101965,"An energy-aware, load-balanced and secure IoMT edge-cloud framework for real-time wound assessment",2026,Internet of Things (The Netherlands)
+184,10.1109/ACCESS.2026.3734117,FLChain: Federated Learning and Blockchain for CNC Machine Health,2026,IEEE Access
+185,10.1109/ACCESS.2025.3630350,Toward Secure and Anonymous Patient Monitoring: An Authenticated Key Agreement Protocol with Secure De-Anonymization,2025,IEEE Access
+186,10.53759/7669/jmc202505038,Blockchain-Enabled Security Enhancement for IoT Networks: Integrating LEACH Algorithm and Distributed Ledger Technology,2025,Journal of Machine and Computing
+187,10.1007/s41870-023-01569-0,A secure privacy preserving and access control scheme for medical internet of things (MIoT) using attribute-based signcryption,2024,International Journal of Information Technology (Singapore)
+188,10.1109/ICCR67387.2025.11292223,Secure Hashing Algorithm Using Lightweight Cryptography for IoT Edge Devices,2025,ICCR 2025 - 3rd International Conference on Cyber Resilience
+189,10.1016/j.sysarc.2023.102859,IoT-RRHM: Provably secure IoT-based real-time remote healthcare monitoring framework,2023,Journal of Systems Architecture
+190,10.1109/ICSSCNA68616.2026.11546890,Blockchain-Enabled Fake Food Product Authentication and Health Risk Assessment Using Machine Learning and Cryptographic Hashing,2026,"International Conference on Signal, Systems, and Computing for Next-Gen Automation, ICSSCNA 2026 - Proceedings"
+191,10.3390/sym15010152,Implication of Lightweight and Robust Hash Function to Support Key Exchange in Health Sensor Networks,2023,Symmetry
+192,10.1109/TCE.2025.3587082,Digital Forensic Authentication and Key Agreement Protocol for Biometric-Based Consumer Electronics Devices,2025,IEEE Transactions on Consumer Electronics
+193,10.1109/IDCIoT56793.2023.10053538,A Secure Data Sharing Framework with Blockchain in IoMT using Bald Eagle Search Optimization,2023,"IDCIoT 2023 - International Conference on Intelligent Data Communication Technologies and Internet of Things, Proceedings"
+194,10.1007/s12559-026-10616-4,"AI-HealthChain: A Blockchain and Artificial Intelligence-Integrated Framework for Secure Healthcare IoT with Enhanced Performance, Energy Efficiency, and Safety",2026,Cognitive Computation
+195,10.1109/JIOT.2025.3589237,Efficient Privacy-Preserving Similarity Retrieval With Fine-Grained Access Control,2025,IEEE Internet of Things Journal
+196,10.1007/s42979-024-03430-y,An API Security Framework for IoT-Enabled Healthcare System with the Application Blockchain-Based Smart Contract,2024,SN Computer Science
+197,10.1109/CSNet64211.2024.10851748,A Robust Anonymous Authentication Scheme for Securing IoT-Enabled Healthcare Services,2024,"Proceedings of the 8th Cyber Security in Networking Conference: AI for Cybersecurity, CSNet 2024"
+198,10.1007/s10207-023-00762-3,PPAM-mIoMT: a privacy-preserving authentication with device verification for securing healthcare systems in 5G networks,2024,International Journal of Information Security
+199,10.1016/j.ibmed.2026.100486,Healthcare bias estimation with XAI model for clinical workflow,2026,Intelligence-Based Medicine
+200,10.24996/ijs.2024.65.5.38,Monitoring System Based on New Chaotic System and IoT,2024,Iraqi Journal of Science
+201,10.13189/eer.2025.130611,Energy-Efficient Green IoT System for Real-Time Air Quality Monitoring of PM1–PM10,2025,Environment and Ecology Research
+202,10.3389/fphy.2025.1522170,Efficient and secure electronic evidence exchange scheme for internet of things,2025,Frontiers in Physics
+203,10.1155/2024/6995202,An Efficient Secure Sharing of Electronic Health Records Using IoT-Based Hyperledger Blockchain,2024,International Journal of Intelligent Systems
+204,10.1016/j.future.2026.108550,Improved hypergraph-based authentication scheme with IDS framework for secure IoT systems,2026,Future Generation Computer Systems
+205,10.1504/IJVICS.2025.10076622,A secure authenticated establishment framework for fog-assisted aerial vehicles,2026,International Journal of Vehicle Information and Communication Systems
+206,10.1109/ICICNCT66124.2025.11233122,Secure Authentication in IoT Devices Using Lightweight Multi-Factor Cryptographic Schemes,2025,"International Conference on Intelligent Communication Networks and Computational Techniques, ICICNCT 2025"
+207,10.1016/j.csa.2024.100066,EMAKAS: An efficient three-factor mutual authentication and key-agreement scheme for IoT environment,2025,Cyber Security and Applications
+208,10.1109/JIOT.2023.3285388,QB-IMD: A Secure Medical Data Processing System With Privacy Protection Based on Quantum Blockchain for IoMT,2024,IEEE Internet of Things Journal
+209,10.1109/MCOMSTD.2026.3734465,A Blockchain-Assisted Fine-Grained Access Control Framework for AI-Native 6G Intelligent Internet of Medical Things,2026,IEEE Communications Standards Magazine
+210,,IBLOSH: IOT-Enabled Blockchain-Based Data Security Framework for Healthcare System,2023,International Journal of Intelligent Systems and Applications in Engineering
+211,10.3390/s25195988,SecureEdge-MedChain: A Post-Quantum Blockchain and Federated Learning Framework for Real-Time Predictive Diagnostics in IoMT,2025,Sensors
+212,10.3390/s26072021,A Kyber-Based Lightweight Cloud-Assisted Authentication Scheme for Medical IoT,2026,Sensors
+213,10.56979/401/2022/88,Security and Privacy for Future Healthcare IoT,2022,Journal of Computing and Biomedical Informatics
+214,10.23919/FRUCT70069.2026.11506557,Edge-Based Digital Forensics for Medical IoT with Permissioned Blockchain Verification,2026,"Conference of Open Innovation Association, FRUCT"
+215,10.1007/978-981-97-7862-1_36,Enabling Security in Healthcare IoT System Using Blockchain with Efficient Consensus Protocols and Smart Contracts,2024,Lecture Notes in Electrical Engineering
+216,10.1109/CIACON70148.2026.11688975,A SHA-256 Driven Tent Map and Dynamic S-Box Based Secure MRI Image Encryption Framework for Healthcare IoT Systems,2026,"International Conference on Computing, Intelligence and Applications, CIACON 2026"
+217,10.1109/IJCNN60899.2024.10650519,From Data Integrity to Global ModeI Integrity for Decentralized Federated Learning: A Blockchain-based Approach,2024,Proceedings of the International Joint Conference on Neural Networks
+218,10.1016/j.adhoc.2025.104059,A blockchain-integrated PUF framework for secure authentication and communication,2026,Ad Hoc Networks
+219,10.1007/s42979-026-05080-8,Enhanced Phishing Detection and Prevention in Smart Healthcare with Lightweight Authentication Framework,2026,SN Computer Science
+220,10.1007/s10586-025-05573-w,Enhancing color image encryption scheme with a chaotic map and Fibonacci transform,2025,Cluster Computing
+221,10.1504/IJAHUC.2025.144400,Secure transmission and authentication protocol in IoT with deep-Q-net-key updation,2025,International Journal of Ad Hoc and Ubiquitous Computing
+222,10.1080/01969722.2023.2177801,Enhance Security and Privacy in VANET Based Sensor Monitoring and Emergency Services,2024,Cybernetics and Systems
+223,10.3390/electronics15040864,Blockchain-Enabled Governance for Health IoT Data Access via Interpretable Multi-Objective Optimization and Bargaining Under Privacy–Latency–Robustness Trade-Offs,2026,Electronics (Switzerland)
+224,10.3390/app16157826,Smart Pasture Management for Optimizing Grazing Capacity and Herbage Production,2026,Applied Sciences (Switzerland)
+225,10.1007/s00607-025-01491-2,Smart data flow: a trust-driven hybrid fragmentation framework for optimizing data transmission in IoT-enabled edge-fog-cloud systems,2025,Computing
+226,10.1063/5.0150469,Secure Authentication Protocol-Based Blockchain in IoT Platform for Health Care Monitoring Using DKHMAC Proof of Work,2023,AIP Conference Proceedings
+227,10.33889/IJMEMS.2025.10.6.096,Resource Efficiency-Driven Consensus (REDC): A Machine Learning-Based Blockchain Framework for Healthcare IoT Systems,2025,"International Journal of Mathematical, Engineering and Management Sciences"
+228,10.1108/JEIM-02-2021-0084,Securing and managing healthcare data generated by intelligent blockchain systems on cloud networks through DNA cryptography,2023,Journal of Enterprise Information Management
+229,10.1109/TNSE.2022.3203927,Resource-Efficient Authenticated Data Sharing Mechanism for Smart Wearable Systems,2023,IEEE Transactions on Network Science and Engineering
+230,10.1016/j.iot.2024.101459,RAAF-MEC: Reliable and anonymous authentication framework for IoT-enabled mobile edge computing environment,2025,Internet of Things (The Netherlands)
+231,10.1007/s00500-025-11021-z,Quantum-secure lightweight fuzzy extractor based user authentication scheme for internet of medical things,2026,Soft Computing
+232,10.1117/12.3031898,EPTDMS: efficient and privacy-preserving top-k disease matching scheme for cloud-assisted e-healthcare system,2024,Proceedings of SPIE - The International Society for Optical Engineering
+233,10.1109/JIOT.2023.3279035,Lightweight Authentication Scheme for Healthcare with Robustness to Desynchronization Attacks,2023,IEEE Internet of Things Journal
+234,10.1002/cpe.70294,Lightweight Traceable Data Circulation Encryption Scheme for Edge Computing,2025,Concurrency and Computation: Practice and Experience
+235,10.3390/s23094307,SM2-Based Offline/Online Efficient Data Integrity Verification Scheme for Multiple Application Scenarios,2023,Sensors
+236,10.1109/JSSC.2026.3739699,A 16-nm 0.016-μJ ⋅ mm2/Op Lightweight MLWE-Based PQC KEM ASIC With ASIC-Cost-Driven Parameter Optimization,2026,IEEE Journal of Solid-State Circuits
+237,10.3390/s26123803,DSHformer: Locality-Sensitive Hash Attention and Prototype Alignment for Sensor-Based Human Activity Recognition,2026,Sensors
+238,10.3390/engproc2026134076,Quantum-Resistant Encryption for IoT Communication in Critical Engineering Infrastructure †,2026,Engineering Proceedings
+239,10.22967/HCIS.2026.16.039,Blockchain-Based Lightweight Anonymous Authentication Scheme for Security Enhancement in Internet of Medical Things Environment,2026,Human-centric Computing and Information Sciences
+240,10.1145/3626772.3657791,TGOnline: Enhancing Temporal Graph Learning with Adaptive Online Meta-Learning,2024,SIGIR 2024 - Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval
+241,10.1007/s41870-023-01460-y,Lightweight micro-architecture for IoT & FPGA security,2023,International Journal of Information Technology (Singapore)
+242,10.1109/IDSAC70973.2026.11650623,Remote Medical Security Authentication Protocol Based on PUF,2026,"Proceedings of 2026 2nd International Conference on IOT, Data Science and Advanced Computing, IDSAC 2026"
+243,10.1080/15376494.2025.2513058,Blockchain-based deep learning model for secure 3D biomechanical analysis of umbilical cords,2026,Mechanics of Advanced Materials and Structures
+244,10.1109/JIOT.2026.3699575,A Privacy-Aware Medical Record Query Scheme with Anonymous Authentication in Wireless Body Area Networks,2026,IEEE Internet of Things Journal
+245,10.1109/TCE.2026.3696410,Blockchain-Based Secure and Efficient Federated Learning Scheme for IoMT Consumer Electronics Devices,2026,IEEE Transactions on Consumer Electronics
+246,10.48084/etasr.12644,SC-LAMT: A Side-Channel Hardened Lightweight Protocol for Secure Wearable Medical Devices,2025,"Engineering, Technology and Applied Science Research"
+247,10.1109/CIEC59440.2024.10468237,A light weight mutual authentication and key generation scheme for RFID systems used in Medical IoT,2024,"2024 IEEE 3rd International Conference on Control, Instrumentation, Energy and Communication, CIEC 2024 - Proceedings"
+248,10.1007/s11042-021-11604-6,Design of high-speed blockchain-based sidechaining peer to peer communication protocol over 5G networks,2022,Multimedia Tools and Applications
+249,10.1007/s00521-024-10039-y,Deep neural network-based secure healthcare framework,2024,Neural Computing and Applications
+250,10.1007/s10586-025-05569-6,L2AI: lightweight three-factor authentication and authorization in an IoMT blockchain-based environment with unsecure channel communication,2025,Cluster Computing
+251,10.1038/s41598-025-00474-9,Synergized security framework: revolutionizing wireless sensor networks through comparative methodological analysis,2025,Scientific Reports
+252,10.1002/ett.5035,SKALP: Secure key agreement and lightweight protocol for dew-assisted IoT enabled edge computing,2024,Transactions on Emerging Telecommunications Technologies
+253,10.1007/s10586-023-04130-7,Secure and energy-efficient data transmission framework for IoT-based healthcare applications using EMCQLR and EKECC,2024,Cluster Computing
+254,10.1007/978-3-032-07275-7_33,"Post-quantum Cryptography in Practice: A Survey of Algorithms, Applications, and Deployment Challenges",2026,Lecture Notes in Networks and Systems
+255,10.14569/IJACSA.2024.0150927,Optimized Fertilizer Dispensing for Sustainable Agriculture Through Secured IoT-Blockchain Framework IoT-Blockchain Framework for Sustainable Agriculture,2024,International Journal of Advanced Computer Science and Applications
+256,10.3390/s25247583,Edge-Enabled Hybrid Encryption Framework for Secure Health Information Exchange in IoT-Based Smart Healthcare Systems,2025,Sensors
+257,10.1038/s41598-026-35014-6,Enhancing patient admission efficiency through a hybrid cloud framework for medical record sharing,2026,Scientific Reports
+258,10.1371/journal.pone.0346982,A cross-dataset harmonized intrusion detection framework with statistically validated multi-model learning,2026,PLOS One
+259,10.1093/comjnl/bxac123,A Novel Construction Of Certificateless Aggregate Signature Scheme For Healthcare Wireless Medical Sensor Networks,2023,Computer Journal
+260,10.1016/j.micpro.2022.104722,An improved biometric based user authentication and key agreement scheme for intelligent sensor based wireless communication,2023,Microprocessors and Microsystems
+261,10.1007/s11277-024-11595-1,A New Hybrid MAC Protocol for UAV-based Data Gathering in Dense IoT Network Applications,2024,Wireless Personal Communications
+262,10.23940/ijpe.25.02.p3.8493,Comparative Analysis of Hash Functions in Blockchain for Implementation of Blockchain on a Resource-Constrained System,2025,International Journal of Performability Engineering
+263,10.1109/JIOT.2022.3175756,A Lightweight and Anonymous Authentication and Key Agreement Protocol for Wireless Body Area Networks,2022,IEEE Internet of Things Journal
+264,10.1007/s11042-024-19188-7,Improving security performance of Internet of Medical Things using hybrid metaheuristic model,2025,Multimedia Tools and Applications
+265,10.5750/ijme.v1i1.1392,HYBRID DIGITAL CERTIFICATE MANAGEMENT SYSTEM WITH QR CODE AND IOT INTEGRATED ON HYPERLEDGER FABRIC BLOCKCHAIN,2024,Transactions of the Royal Institution of Naval Architects Part A: International Journal of Maritime Engineering
+266,10.1038/s41598-026-53641-x,SELAM: selective ECC-based lightweight authentication for the internet of medical things,2026,Scientific Reports
+267,10.1016/j.adhoc.2024.103427,User security authentication protocol in multi gateway scenarios of the Internet of Things,2024,Ad Hoc Networks
+268,10.1109/ECAI69016.2026.11613778,Provably Ultra-Lightweight and Post-Quantum Biometric Mutual Authentication Protocol for Secure IOHT Environments,2026,"Proceedings of the 18th International Conference on Electronics, Computers and Artificial Intelligence, ECAI 2026"
+269,10.1007/978-981-95-6853-6_24,Lightweight Group Authentication and Key Agreement Protocol with Cross-Slice Handover for 5G Network Slicing,2026,Lecture Notes in Electrical Engineering
+270,10.1109/JIOT.2021.3080461,Lightweight and Anonymity-Preserving User Authentication Scheme for IoT-Based Healthcare,2022,IEEE Internet of Things Journal
+271,10.1007/978-3-032-11453-2_19,Formal Verification and Comparative Analysis of a Lightweight Authentication Protocol for IoT Healthcare Applications,2026,Lecture Notes in Networks and Systems
+272,10.1109/JIOT.2025.3643472,Practical Certificateless Aggregate Signcryption With Public Verification for IoMT,2026,IEEE Internet of Things Journal
+273,10.1109/TII.2021.3126119,Secure Data Transmission in Internet of Medical Things Using RES-256 Algorithm,2022,IEEE Transactions on Industrial Informatics
+274,10.1145/3570361.3592499,TherapyPal: Towards a Privacy-Preserving Companion Diagnostic Tool based on Digital Symptomatic Phenotyping,2023,"Proceedings of the Annual International Conference on Mobile Computing and Networking, MOBICOM"
+275,10.1109/ICKECS70176.2026.11527650,Adaptive Multi-Modal Intelligence Framework for Explainable and Energy-Efficient Deep Learning Systems,2026,ICKECS 2026 - Proceedings of 4th IEEE International Conference on Knowledge Engineering and Communication Systems
+276,10.1109/ICETEG66194.2025.11473057,Quantum-Secure Blockchain Authentication Protocol for 6G Devices,2025,"International Conference on Emerging Technologies in Electronics and Green Energy, ICETEG 2025"
+277,10.31838/NJAP/07.03.16,Design of a Secure and Scalable Key Management Protocol for IoT Communication over RF-Constrained Wireless Networks,2025,National Journal of Antennas and Propagation
+278,10.1177/18724981251372292,Blockchain-enabled security for healthcare data communication in IoT-driven 5G networks,2025,Intelligent Decision Technologies
+279,10.1142/S0219467823400041,A Novel High-Speed Data Encryption Scheme for Internet of Medical Things Using Modi¯ed Elliptic Curve Di±e–Hellman and Advance Encryption Standard,2024,International Journal of Image and Graphics
+280,10.1109/ACCESS.2025.3593197,5G-MobiCare: A Secure 5G Assisted Remote Mobile Health Monitoring Platform,2025,IEEE Access
+281,10.3390/s22093336,Wearable and Portable GPS Solutions for Monitoring Mobility in Dementia: A Systematic Review,2022,Sensors
+282,10.1109/JIOT.2025.3555159,Generative AI-Enabled Quantum Encryption Algorithm for Securing IoT-Based Healthcare Application Using Blockchain,2025,IEEE Internet of Things Journal
+283,10.1016/j.comnet.2023.110021,Lightweight zero-knowledge authentication scheme for IoT embedded devices,2023,Computer Networks
+284,10.1016/j.pmcj.2026.102222,MedSec-IoT: A secure authentication framework for IoT-enabled medical systems,2026,Pervasive and Mobile Computing
+285,10.1109/TMC.2025.3526519,A Security-Enhanced Ultra-Lightweight and Anonymous User Authentication Protocol for Telehealthcare Information Systems,2025,IEEE Transactions on Mobile Computing
+286,10.1002/cpe.6510,Lightweight privacy-aware secure authentication scheme for cyber-physical systems in the edge intelligence era,2023,Concurrency and Computation: Practice and Experience
+287,10.1016/j.cmpb.2022.106637,Human-computer interaction based interface design of intelligent health detection using PCANet and multi-sensor information fusion,2022,Computer Methods and Programs in Biomedicine
+288,10.5530/jscires.20260030,Bioreactors in Medical and Biotechnological Processes: A Scientometric Review,2026,Journal of Scientometric Research
+289,10.1186/s13677-026-00856-y,Edge intelligence for on-site risk detection in road and bridge engineering,2026,Journal of Cloud Computing
+290,10.3233/JIFS-232802,Revised elliptic curve cryptography multi-signature scheme (RECC-MSS) for enhancing security in electronic health record (EHR) system,2023,Journal of Intelligent and Fuzzy Systems
+291,10.1016/j.iot.2025.101810,Enhancing computation and security in MEC-Aided IoT for medical imaging with QCNNs and post-Quantum cryptography,2025,Internet of Things (The Netherlands)
+292,10.3389/fcomp.2026.1652980,Explainable AI digital twin framework for early lung disease detection,2026,Frontiers in Computer Science
+293,10.1117/12.3057050,A Privacy Protection Medical Record Retrieval Scheme for WBAN,2025,Proceedings of SPIE - The International Society for Optical Engineering
+294,10.1007/s43926-026-00364-0,Blake2 Enhanced Cyclic Integrity and Authentication Protocol for SDN IoT Security,2026,Discover Internet of Things
+295,10.1109/TCE.2024.3444824,Ensuring Zero Trust IoT Data Privacy: Differential Privacy in Blockchain Using Federated Learning,2025,IEEE Transactions on Consumer Electronics
+296,10.1590/S1413-41522025015,Block chain-based privacy preservation with improved Rabin digital signature algorithm for Internet of Things,2025,Engenharia Sanitaria e Ambiental
+297,10.1007/s44443-026-01159-7,ChaoticMine: hybrid asymmetric autoencoder and chaotic map framework for secure wireless image encryption and threat detection,2026,Journal of King Saud University - Computer and Information Sciences
+298,10.1038/s41598-025-94345-y,ESHA-256_GBGO: a high-performance and optimized security framework for internet of medical thing,2025,Scientific Reports
+299,10.18280/ria.370403,SFoG-RPI: A Secured QoS Aware and Load Balancing Framework for FoG Computing in Healthcare Paradigm,2023,Revue d'Intelligence Artificielle
+300,10.1109/ISCC58397.2023.10217960,IBAM: IPFS and Blockchain based Authentication for MQTT protocol in IoT,2023,Proceedings - IEEE Symposium on Computers and Communications
+301,10.1109/NaNA66698.2025.00075,Gender- and Age-Specific Trends in Adolescent Depression: A Study Based on Secure Communication and Encrypted Data Systems,2025,"Proceedings - 2025 International Conference on Networking and Network Applications, NaNA 2025"
+302,10.1109/JBHI.2022.3157725,Privacy-Preserving Federated Learning for Internet of Medical Things Under Edge Computing,2023,IEEE Journal of Biomedical and Health Informatics
+303,10.1109/JIOT.2023.3262498,LSNCP: Lightweight and Secure Numeric Comparison Protocol for Wireless Body Area Networks,2023,IEEE Internet of Things Journal
+304,10.1016/j.hcc.2023.100178,Anonymity preserving lightweight authentication protocol for resource-limited wireless sensor networks,2024,High-Confidence Computing
+305,10.1016/j.cose.2024.104138,Advancing IoMT security: A two-factor authentication model employing PUF and Fuzzy logic techniques,2025,Computers and Security
+306,10.3390/math11132951,An Anonymous Authentication Scheme Based on Chinese Residue Theorem in Wireless Body Area Networks,2023,Mathematics
+307,10.1007/978-3-031-05491-4_12,Comments on a Scalable Healthcare Authentication Protocol with Attack-Resilience and Anonymous Key-Agreement,2023,"Smart Innovation, Systems and Technologies"
+308,10.5815/ijwmt.2024.06.03,Secure Communication in Wireless Body Area Networks with ECC-Based Key Management and Renewal Protocols,2024,International Journal of Wireless and Microwave Technologies
+309,10.1016/j.aej.2025.01.051,A privacy-preserving and energy efficient authentication protocol for the cloud-based e-healthcare system,2025,Alexandria Engineering Journal
+310,10.1109/JIOT.2023.3281263,DASLog: Decentralized Auditable Secure Logging for UAV Ecosystems,2023,IEEE Internet of Things Journal
+311,10.1109/DTISD69661.2026.11668274,A Hybrid Lightweight Adaptive Authentication Protocol for Wireless Medical Sensor Networks,2026,"DTISD 2026 - 2026 International Conference on Digital Transformation, Innovation and Sustainable Development: Smart Change for Sustainable Future, Conference Proceedings"
+312,10.1007/s12652-024-04780-4,An improved blockchain framework for ORAP verification and data security in healthcare,2024,Journal of Ambient Intelligence and Humanized Computing
+313,10.1109/TCC.2022.3229269,Anonymous Aggregate Fine-Grained Cloud Data Verification System for Smart Health,2023,IEEE Transactions on Cloud Computing
+314,10.1016/j.cose.2022.102753,Ibn Sina: A patient privacy-preserving authentication protocol in medical internet of things,2022,Computers and Security
+315,10.1504/IJAHUC.2026.152540,Lightweight and resilient blockchain-enabled mutual authentication and key establishment protocol for smart health devices in IoMT,2026,International Journal of Ad Hoc and Ubiquitous Computing
+316,10.1186/s42400-025-00536-5,Lightweight anonymous authentication and key agreement protocol resistant to desynchronization attacks,2026,Cybersecurity
+317,10.1109/CSIT65290.2024.10982678,Security and Efficiency Models for Cyber-Physical Systems in Medical Devices,2024,International Scientific and Technical Conference on Computer Sciences and Information Technologies
+318,10.1109/ICITSIF69060.2026.11609103,Quantum-Resilient Cryptographic Protocols for Next-Generation IoT Devices,2026,"2026 1st IEEE International Conference on Intelligent Technologies for a Sustainable and Inclusive Future, ICITSIF 2026"
+319,10.37934/ARASET.32.2.107118,Reliable and Secure Data Transfer in IoT Networks using Knight-Tour and PHLSB Method,2023,Journal of Advanced Research in Applied Sciences and Engineering Technology
+320,10.1016/j.knosys.2026.116994,A novel image authentication scheme using eight-neighborhood difference patterns and evolutionary toss crossover operators,2026,Knowledge-Based Systems
+321,10.32604/cmes.2026.087402,"Lightweight Blockchain-Edge Security Framework for IoT Smart Spaces: Architecture, Threat Mitigation, and Real-World Validation",2026,CMES - Computer Modeling in Engineering and Sciences
+322,10.1016/j.csi.2026.104140,Hybrid-blockchain-based cross-domain authentication for internet of marine things,2026,Computer Standards and Interfaces
+323,10.1109/ICERCS63125.2024.10895327,Advanced Security Framework for Patient Monitoring Systems: Integrating Machine Learning and Encryption for Enhanced Data Protection,2024,"2nd International Conference on Emerging Research in Computational Science, ICERCS 2024"
+324,10.1109/JIOT.2023.3315712,Designing a Security Framework Based on Hybrid Communication in Internet of Nano Things,2024,IEEE Internet of Things Journal
+325,10.1145/3579375.3579389,Demystifying Threshold Elliptic Curve Digital Signature Algorithm for MultiParty Applications,2023,ACM International Conference Proceeding Series
+326,10.11591/ijece.v13i2.pp1782-1794,A lightweight and secure multilayer authentication scheme for wireless body area networks in healthcare system,2023,International Journal of Electrical and Computer Engineering
+327,10.1109/JIOT.2026.3734097,Accountable Ciphertext-Policy Data Delivery Scheme with Cache-Reusable Pre-Encryption for Medical Cloud-IIoT,2026,IEEE Internet of Things Journal
+328,10.1007/978-981-96-4691-3_16,A Novel Enhancing Security Framework of IoT Enabled Healthcare Data,2026,Lecture Notes in Networks and Systems
+329,10.1109/CIoT53061.2022.9766463,A Secure Authentication and Access Control Scheme for CoAP-based IoT,2022,"5th Conference on Cloud and Internet of Things, CIoT 2022"
+330,10.1109/IOTM.001.2100215,Post Quantum Lattice-Based Secure Framework using Aggregate Signature for Ambient Intelligence Assisted Blockchain-Based IoT Applications,2023,IEEE Internet of Things Magazine
+331,10.1007/978-3-031-35251-5_6,Multi-blockchain Scheme Based on IoT and Smart Contracts in the Agricultural Field for Data Management,2023,Lecture Notes in Networks and Systems
+332,10.4108/eetpht.9.3114,An efficient and secure mutual authentication protocol in wireless body area network,2023,EAI Endorsed Transactions on Pervasive Health and Technology
+333,10.22266/ijies2026.0331.40,A Lightweight Cryptographic Framework for Medical IoT Using PUF-Enhanced ECDH and Proof-of-Trusted-Hash Blockchain,2026,International Journal of Intelligent Engineering and Systems
+334,10.1177/18479790251315317,Wireless body area network: Architecture and security mechanism for healthcare using internet of things,2025,International Journal of Engineering Business Management
+335,10.1109/ICSPCRE62303.2024.10675052,Design of Lightweight Authentication Scheme for Low Power Internet of Medical Things (IoMT),2024,"2024 IEEE International Conference on Smart Power Control and Renewable Energy, ICSPCRE 2024"
+336,10.1007/s12083-024-01686-y,A lightweight and anonymous mutual authentication and key agreement scheme for WBAN,2024,Peer-to-Peer Networking and Applications
+337,10.1109/ICSSAS68835.2026.11559572,"Integrate AI and Blockchain to Provide Safe, Real-Time Healthcare Analytics: Enhancing Intelligent Decision Systems",2026,"Proceedings of 4th International Conference on Self Sustainable Artificial Intelligence Systems, ICSSAS 2026"
+338,10.1109/IWCMC69287.2026.11579992,"Cross-Layer Security Framework for the Internet of Vehicles: Fuzzy Gateway Selection, Hierarchical Blockchain Authentication, and Mobile Edge Computing-Enhanced Public Key Infrastructure",2026,"2026 International Wireless Communications and Mobile Computing Conference, IWCMC 2026"
+339,10.14569/IJACSA.2026.0170961,"ATLAS-FL: Active Timing-Adversary-Resilient Secure Aggregation for Gateway-Assisted IoT, IIoT, and IoMT Federated Intrusion Detection",2026,International Journal of Advanced Computer Science and Applications
+340,,A lightweight Secure Boot Mechanism for Protecting the Firmware of IOT Devices,2025,CEUR Workshop Proceedings
+341,10.1109/IAEAC65194.2025.11165829,A Review of Blockchain-Based Authentication Research,2025,"IEEE Advanced Information Technology, Electronic and Automation Control Conference (IAEAC)"
+342,10.1109/FLICS70075.2026.11621902,Privacy-Preserving Genomic Classification: A Blockchain-Based Federated Learning Approach,2026,"2026 2nd International Conference on Federated Learning and Intelligent Computing Systems, FLICS 2026"
+343,10.1007/s12200-022-00028-1,Public auditing for real-time medical sensor data in cloud-assisted HealthIIoT system,2022,Frontiers of Optoelectronics
+344,10.1109/ACCESS.2025.3568448,A Secure COVID Affected CT Scan Image Encryption Scheme Using Hybrid MLSCM for IoMT Environment,2025,IEEE Access
+345,10.3390/mti6040027,A Record Linkage‐Based Data Deduplication Framework with DataCleaner Extension,2022,Multimodal Technologies and Interaction
+346,10.37394/23209.2025.22.21,Benchmarking Bilinear Pair Cryptography for Resource-Constrained Platforms Using Raspberry Pi,2025,WSEAS Transactions on Information Science and Applications
+347,10.22967/HCIS.2024.14.007,EPDR: An Efficient and Privacy-Preserving Disease Research System with Horizontal Federated Learning in the Internet of Medical Things,2024,Human-centric Computing and Information Sciences
+348,10.1038/s41598-026-40356-2,A cloud server centric multifactor lightweight authentication scheme for eHealth systems,2026,Scientific Reports
+349,10.1007/s12652-026-05081-8,Intelligent medical cyber-physical systems in digital healthcare: a post-quantum secure multimodal transformer framework,2026,Journal of Ambient Intelligence and Humanized Computing
+350,10.1504/IJVICS.2026.155153,A secure authenticated establishment framework for fog-assisted aerial vehicles,2025,International Journal of Vehicle Information and Communication Systems
+351,10.1109/ICSIP57908.2023.10270858,Lightweight Authentication for Resource-Constrained Devices in Smart Grid,2023,"2023 8th International Conference on Signal and Image Processing, ICSIP 2023"
+352,10.14445/22315381/IJETT-V70I6P213,Merkle Tree-based Access Structure for Sensitive Attributes in Patient-Centric Data,2022,International Journal of Engineering Trends and Technology
+353,10.1002/cpe.70829,A Novel Blockchain-Integrated Cryptographic Honey Encryption Method for Privacy and Security of Electronic Health Records,2026,Concurrency and Computation: Practice and Experience
+354,10.1007/978-981-97-6726-7_12,Multi-factor Authentication and Data Integrity for WBAN Using Hash-Based Techniques,2024,Lecture Notes in Networks and Systems
+355,10.1109/ICTBIG68706.2025.11323865,Advanced Deep Learning Architectures for Enhanced Predictive Accuracy in Decentralized Blockchain-Based Risk Mitigation,2025,"2025 IEEE 5th International Conference on ICT in Business Industry and Government, ICTBIG 2025"
+356,10.1109/IOT-SIU65919.2025.11402714,Quantum Cryptography for Securing the Internet of Things: A Comprehensive Literature Survey,2025,"Proceedings - 2025 5th International Conference on Internet of Things: Smart Innovation and Usage, IoT-SIU 2025"
+357,10.1007/978-981-99-1699-3_15,A Group Authentication Scheme for IoT 5G Network Enabled e-Healthcare System,2023,Lecture Notes in Networks and Systems
+358,10.1007/s12083-025-02161-y,Lightweight authentication framework for iot-centric smart healthcare systems,2026,Peer-to-Peer Networking and Applications
+359,10.1007/s40009-026-02122-w,Protecting Healthcare Data Integrity and Security with Advanced Cryptographic Algorithms,2026,National Academy Science Letters
+360,10.3390/s26030994,A Hybrid Hash–Encryption Scheme for Secure Transmission and Verification of Marine Scientific Research Data,2026,Sensors
+361,10.18080/jtde.v13n3.1301,An Energy-Efficient Based Secure IOT Data Transfer with Hashed Data Access Policy Using ACROT-DHSKECC and LSCRC32,2025,Journal of Telecommunications and the Digital Economy
+362,,Symmetric and Asymmetric Encryption Schemes for Internet of Things: A Survey,2023,International Journal of Intelligent Systems and Applications in Engineering
+363,10.1007/s11227-024-06650-4,PPLBB: a novel privacy-preserving lattice-based blockchain platform in IoMT,2025,Journal of Supercomputing
+364,10.1109/JIOT.2024.3365909,VMEMDA: Verifiable Multidimensional Encrypted Medical Data Aggregation Scheme for Cloud-Based Wireless Body Area Networks,2024,IEEE Internet of Things Journal
+365,10.1109/JIOT.2025.3543488,PLAKA-MD: PUF-Based Lightweight Authentication and Key Agreement Scheme for Medical Devices in IoHT,2025,IEEE Internet of Things Journal
+366,10.1007/s12083-024-01717-8,Certificate-less Aggregate Signature Authentication Scheme (CLASAS) for secure and efficient data transmission in Wireless Sensor Networks (WSNs),2024,Peer-to-Peer Networking and Applications
+367,10.1109/JBHI.2023.3288199,IoMT-Based Smart Healthcare Detection System Driven by Quantum Blockchain and Quantum Neural Network,2024,IEEE Journal of Biomedical and Health Informatics
+368,10.1371/journal.pone.0348600,Post-quantum cognitive zero trust architecture for healthcare IoT devices,2026,PLOS One
+369,10.1109/CMSS69636.2026.11689431,A Lightweight Edge-Based Framework for Network Traffic Monitoring and Anomaly Detection in Internet of Medical Things (IoMT) Systems,2026,"Proceedings - 2nd International Conference on Modern Sustainable Systems, CMSS 2026"
+370,10.1109/ICASSP49660.2025.10889850,Security-Enhanced Data Transmission Scheme for IoT-Based Healthcare in Remote Areas,2025,"ICASSP, IEEE International Conference on Acoustics, Speech and Signal Processing - Proceedings"
+371,10.1016/j.smhl.2022.100298,Cantor Pairing lightweight key generation for wireless body area networks,2022,Smart Health
+372,10.1109/JIOT.2026.3660968,Ascon-Based Lightweight and Robust Authentication Scheme for IoT-Enabled Healthcare System,2026,IEEE Internet of Things Journal
+373,10.1007/978-981-96-0154-7_11,A PUF-Based Lightweight Mutual Authentication Scheme for IoT Devices,2024,Communications in Computer and Information Science
+374,10.3233/THC-231895,IoT-based external attacks aware secure healthcare framework using blockchain and SB-RNN-NVS-FU techniques,2024,Technology and Health Care
+375,10.1109/IWCMC58020.2023.10182980,A Lightweight Blockchain for the Internet of Medical Things Using Hash-based Message Authentication Codes,2023,"2023 International Wireless Communications and Mobile Computing, IWCMC 2023"
+376,10.52783/anvi.v27.1555,Enhancing Security in IoT Devices with a Comprehensive Analysis of Lightweight Cryptographic Algorithms,2024,Advances in Nonlinear Variational Inequalities
+377,10.31763/ijrcs.v6i4.2544,Lightweight Ephemeral Hash-Chain Authentication for Secure Power-Constrained Medical IoT Devices,2026,International Journal of Robotics and Control Systems
+378,10.1109/ICWITE59797.2024.10503309,SecureHealth IoT: Ensuring Lightweight Security in MQTT Communication for Resource Constrained Devices Using Xor-HMAC Encryption,2024,"Proceedings of ICWITE 2024: IEEE International Conference for Women in Innovation, Technology and Entrepreneurship"
+379,10.7717/peerj-cs.3833,Design and field programmable gate array implementation of a Rossler-driven four-dimensional hyperchaotic Rossler-advanced encryption standard framework for image encryption,2026,PeerJ Computer Science
+380,10.1109/TCE.2026.3663572,Blockchain-PUF Fusion for Privacy-Preserving Authentication Against AI-Enabled Attacks in Consumer IoT Systems,2026,IEEE Transactions on Consumer Electronics
+381,10.1109/TCE.2023.3346459,Secure Access Control for Electronic Health Records in Blockchain-Enabled Consumer Internet of Medical Things,2024,IEEE Transactions on Consumer Electronics
+382,10.1109/JIOT.2023.3323614,Security-Enhanced Lightweight and Anonymity-Preserving User Authentication Scheme for IoT-Based Healthcare,2024,IEEE Internet of Things Journal
+383,10.1111/exsy.12978,Modified Lamport Merkle Digital Signature blockchain framework for authentication of internet of things healthcare data,2022,Expert Systems
+384,10.3390/electronics15010007,A Non-Embedding Watermarking Framework Using MSB-Driven Reference Mapping for Distortion-Free Medical Image Authentication,2026,Electronics (Switzerland)
+385,10.1007/s12652-024-04810-1,Lightweight and privacy-preserving device-to-device authentication to enable secure transitive communication in IoT-based smart healthcare systems,2024,Journal of Ambient Intelligence and Humanized Computing
+386,10.3390/s23146564,A Software Framework for Intelligent Security Measures Regarding Sensor Data in the Context of Ambient Assisted Technology,2023,Sensors
+387,10.1016/j.adhoc.2023.103134,PCAS: Cryptanalysis and improvement of pairing-free certificateless aggregate signature scheme with conditional privacy-preserving for VANETs,2023,Ad Hoc Networks
+388,10.1109/PAIS60821.2023.10322083,Lightweight Mutual Authentication and Key Agreement Scheme for Wearable Devices in Fog-enabled WBAN,2023,"2023 5th International Conference on Pattern Analysis and Intelligent Systems, PAIS 2023"
+389,10.1049/cit2.12218,User privacy prevention model using supervised federated learning-based block chain approach for internet of Medical Things,2023,CAAI Transactions on Intelligence Technology
+390,10.4088/JCP.25m16155,Postmarketing Safety of Transcranial Magnetic Stimulation: A 10-Year MAUDE Database Analysis of Adverse Events and Technological Advancements,2026,Journal of Clinical Psychiatry
+391,10.1016/j.measen.2022.100636,Self-diagnosis platform via IOT-based privacy preserving medical data,2023,Measurement: Sensors
+392,10.1155/2023/8017489,Secure and Efficient Smart Healthcare System Based on Federated Learning,2023,International Journal of Intelligent Systems
+393,10.30880/jscdm.2026.07.02.014,Blockchain-Enabled Federated Learning with Hybrid Deduplication for Privacy-Preserving Biomedical AI: A Multi-Modal Validation Study,2026,Journal of Soft Computing and Data Mining
+394,10.1016/j.imu.2026.101773,HOBNET: A bandwidth-efficient multilayer protocol stack for healthcare blockchain networks,2026,Informatics in Medicine Unlocked
+395,10.1109/TDSC.2026.3700671,A Lightweight Chaotic Map-Based Authentication Scheme for Secure Wearable Computing,2026,IEEE Transactions on Dependable and Secure Computing
+396,10.1109/JIOT.2025.3619877,Optimizing Security of Medical Images Against Statistical Cryptanalysis Using Isomorphic Elliptic Curves,2025,IEEE Internet of Things Journal
+397,10.1109/TELEPE66277.2025.00071,Blockchain-Based Smart Contracts for Automated Trading Systems in Smart Cities,2025,"Proceedings - 2025 2nd International Conference on Telecommunications and Power Electronics, TELEPE 2025"
+398,10.1016/j.compeleceng.2022.108456,Smart health analysis system using regression analysis with iterative hashing for IoT communication networks,2022,Computers and Electrical Engineering
+399,10.1109/ICBAIE63306.2024.11116939,An Efficient Traceability Framework for Tobacco Market Supervision: High Compatibility Integration of RFID and Blockchain Technologies,2024,"2024 5th International Conference on Big Data, Artificial Intelligence and Internet of Things Engineering, ICBAIE 2024"
+400,10.3390/fi18020111,Lightweight Authentication and Dynamic Key Generation for IMU-Based Canine Motion Recognition IoT Systems,2026,Future Internet
+401,10.1109/TVT.2026.3722436,P2PLAF: Privacy-Preserving Lightweight Authentication Framework for Securing Emergency Vehicle Services in VANETs,2026,IEEE Transactions on Vehicular Technology
+402,10.22266/ijies2025.1231.55,Design and Validation of a Blockchain-based Authenticated Key Agreement Protocol for IoT Using AVISPA,2025,International Journal of Intelligent Engineering and Systems
+403,10.1016/j.vlsi.2025.102427,Implementation of an IoT system with a security scheme to predict indoor CO2 levels and mitigate COVID-19 using time series algorithms,2025,Integration
+404,10.2196/57664,A Personalized Data Dashboard to Improve Compliance with Ecological Momentary Assessments in College Students: Protocol for a Microrandomized Trial,2024,JMIR Research Protocols
+405,10.1109/ESAI67033.2025.11438652,"A blind watermarking Scheme for Medical Images Based on DWT, SVD, and Arnold Transform to Strengthen E-Health Security",2025,"2025 4th International Conference on Embedded Systems and Artificial Intelligence, ESAI 2025"
+406,10.1007/s11042-024-19281-x,Lightweight medical-image encryption technique for IoMT based healthcare applications,2025,Multimedia Tools and Applications
+407,10.1109/ACCESS.2025.3533367,A Novel Pairing Free Revocable Certificateless Encryption With Ciphertext Evolution for Healthcare System,2025,IEEE Access
+408,10.1109/ICCSP68173.2026.11539389,Random Forest Model for Ensuring Integrity of Blockchain-Based Electronic Health Records,2026,"Proceedings of the 2026 12th International Conference on Communication and Signal Processing, ICCSP 2026"
+409,10.1109/IC2E357697.2023.10262628,Dual-encrypted privacy preservation in Blockchain-enabled IoT healthcare system,2023,"2023 International Conference on Computer, Electronics and Electrical Engineering and their Applications, IC2E3 2023"
+410,10.1109/WorldSUAS66815.2025.11199162,Secure and Privacy-Focused Data Transmission Protocols for Medical IoT Applications,2025,"2025 World Skills Conference on Universal Data Analytics and Sciences, WorldSUAS 2025"
+411,10.1109/JIOT.2023.3326547,A Smart CIoT with Secure Healthcare Framework Using Optimized Deep Recuperator Neural Network Long Short-Term Memory,2024,IEEE Internet of Things Journal
+412,10.1186/s13677-026-00918-1,Quantum-enhanced ECG analysis for reliable and secure arrhythmia detection in medical IoT systems,2026,Journal of Cloud Computing
+413,10.1109/DSC61021.2023.10354177,Lightweight Digital Signatures for Internet of Things: Current and Post-Quantum Trends and Visions,2023,"Proceedings - 2023 IEEE Conference on Dependable and Secure Computing, DSC 2023"
+414,10.1109/ICSCSS57650.2023.10169857,Secure and Scalable Internet of Medical Things using Ensemble Lightweight Cryptographic Model,2023,"International Conference on Sustainable Computing and Smart Systems, ICSCSS 2023 - Proceedings"
+415,10.1007/s12083-024-01708-9,HBO-SROA: Honey Badger optimization based clustering with secured remora optimization based routing algorithm in wireless sensor networks,2024,Peer-to-Peer Networking and Applications
+416,10.1109/TIFS.2023.3330577,Locally Verifiable Batch Authentication in IoMT,2024,IEEE Transactions on Information Forensics and Security
+417,10.47974/JDMSC-1900,Secure and scalable data aggregation techniques for healthcare monitoring in WSN,2024,Journal of Discrete Mathematical Sciences and Cryptography
+418,10.1109/RMKMATE69073.2026.11518999,Adaptive SMOTE Hashboost: Safety Based Synthetic Oversampling,2026,"2026 3rd International Conference on Research Methodologies in Knowledge Management Artificial Intelligence and Telecommunication Engineering, RMKMATE 2026"
+419,10.15199/48.2023.10.30,An Efficient Key Management and Authentication Protocol for IoT Networks,2023,Przeglad Elektrotechniczny
+420,10.1007/s11276-022-03070-1,A PUF-based anonymous authentication protocol for wireless medical sensor networks,2022,Wireless Networks
+421,10.1109/IETACS68750.2025.11385473,Design and Implementation of a Smart Contract Integrity Verification Framework for API,2025,IETACS 2025 - 2025 International Conference on Innovations and Emerging Technologies in AI and Communication Systems: Unifying AI and Communication for a Smarter Tomorrow
+422,10.1109/ICAIQSA67794.2025.11440460,Iterative and Empirical Models for Quantum Blockchain in IoT Security: A Systematic Review and Performance Analysis,2025,"2025 International Conference on Artificial Intelligence and Quantum Computation-Based Sensor Application, ICAIQSA 2025 - Proceedings"
+423,10.1016/j.sysarc.2024.103100,A traceable and revocable broadcast encryption scheme for preventing malicious encryptors in Medical IoT,2024,Journal of Systems Architecture
+424,10.1016/j.jisa.2024.103708,A privacy-preserving multi-factor authentication scheme for cloud-assisted IoMT with post-quantum security,2024,Journal of Information Security and Applications
+425,10.1038/s41598-026-59644-y,Edge-assisted post-quantum authentication protocol for IoMT: a privacy-preserving and lightweight approach,2026,Scientific Reports
+426,10.1109/IC363308.2025.10956713,Optimizing Security Protocols for IoT in Healthcare to Ensure Privacy in Smart Patient Monitoring Systems,2025,"2025 International Conference on Intelligent Control, Computing and Communications, IC3 2025"
+427,10.1016/j.iot.2026.102097,TT+: A traitor tracing scheme against malicious encryptors for secure sharing of healthcare electronic health records and cloud TV,2026,Internet of Things (The Netherlands)
+428,10.1007/978-3-031-84426-3_2,Survey on IoT Device Authentication Protocols from Hash Based Schemes to Blockchain Based Schemes,2025,"Lecture Notes of the Institute for Computer Sciences, Social-Informatics and Telecommunications Engineering, LNICST"
+429,10.1007/s10791-026-10478-2,Blockchain anchored chaotic image encryption framework for secure and lightweight integrity verification in distributed networks,2026,Discover Computing
+430,10.1007/s10586-026-06200-y,A hierarchical framework for healthcare IoT deduplication: context-aware chunking and dynamically-tuned multi-tiered filtering of network metadata,2026,Cluster Computing
+431,10.1007/978-981-19-9379-4_13,Physical Unclonable Function and Smart Contract-Based Authentication Protocol for Medical Sensor Network,2023,Lecture Notes in Networks and Systems
+432,10.1142/S0217984926500685,Quantum aggregation signature scheme for intelligent oxygen supply systems,2026,Modern Physics Letters B
+433,10.1109/JIOT.2025.3602311,RePUF-IoT: Reconfigurable PUF-Based Authentication Protocol for IoT-Driven Healthcare Systems,2025,IEEE Internet of Things Journal
+434,10.1109/SIN63213.2024.10871846,Enhancing LoRaWAN Security: Protection Against Bit Flipping Attacks in IoT Networks,2024,"2024 17th International Conference on Security of Information and Networks, SIN 2024"
+435,10.54216/FPA.140220,Hybrid Fusion of Lightweight Security Frameworks Using Data Mining Approach in IoT,2024,Fusion: Practice and Applications
+436,10.1145/3638250,Trustworthy and Efficient Digital Twins in Post-Quantum Era with Hybrid Hardware-Assisted Signatures,2024,"ACM Transactions on Multimedia Computing, Communications and Applications"
+437,10.1109/JIOT.2025.3586825,Efficient Session Key Generation for Securing IoT-Enabled Telecare Medical Systems,2025,IEEE Internet of Things Journal
+438,10.1007/978-981-96-1148-5_5,Intelligent Backpack Based on Wireless Mobile Technology,2025,Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 
+439,10.1007/s41870-025-02926-x,Bernoulli compressed newton optimized multilayer perceptron feed forward fibonacci hash learning based secure aggregated data sharing in mmWave WSN,2025,International Journal of Information Technology (Singapore)
+440,10.1007/s10586-023-04209-1,"Redundancy elimination in IoT oriented big data: a survey, schemes, open challenges and future applications",2024,Cluster Computing
+441,10.1007/s11276-025-04029-8,A novel energy efficient IoT healthcare system using integrated optimization with authentication mechanism,2025,Wireless Networks
+442,10.1109/ISDFS69419.2026.11459013,SafeKid Scan: Early Detection of Digital Addiction in Minors,2026,"Proceedings of the International Symposium on Digital Forensics and Security, ISDFS"
+443,10.1007/s41060-024-00633-7,Secure wireless sensor network transmission using reinforcement learning and homomorphic encryption,2025,International Journal of Data Science and Analytics
+444,10.3778/j.issn.1002-8331.2511-0220,Authentication Protocol for Intelligent Medical Systems Based on Authenticated Encryption with Associated Data; [基于关联数据加密的智能医疗系统认证协议],2026,Computer Engineering and Applications
+445,10.23919/INDIACom70271.2026.11526466,A SIHO-Optimized Distributed CNN for Secure Parkinson's Disease Prediction in IoT Enabled Healthcare with Social-Media Enhanced Patient Interaction,2026,"Proceedings of the 2026 13th International Conference on Computing for Sustainable Global Development, INDIACom 2026"
+446,10.3390/s22031146,Enterprise Data Sharing with Privacy-Preserved Based on Hyperledger Fabric Blockchain in IIOT’s Application,2022,Sensors
+447,10.1109/AISummit66170.2025.11411583,Blockchain-Enabled Secure Frameworks for Healthcare: A Holistic Assessment and Innovations in Medical Imaging Storage,2025,"Proceedings of the 2025 International Conference on Artificial Intelligence and Emerging Technology, Global AI Summit 2025"
+448,,MEDICAL SENSOR AND PATIENT TRAFFIC ACCESS CONTROL FOR SOFTWARE-DEFINED WIRELESS BODY AREA NETWORK,2024,"The International Middle Eastern Simulation and Modelling Conference, MESM 2023"
+449,10.1007/s10895-020-02503-4,"Fluorescence “Turn On–Off” Sensing of Copper (II) Ions Utilizing Coumarin–Based Chemosensor: Experimental Study, Theoretical Calculation, Mineral and Drinking Water Analysis",2020,Journal of Fluorescence
+450,10.1155/2018/7574238,A lightweight privacy protection user authentication and key agreement scheme tailored for the internet of things environment: LightPriauth,2018,Journal of Sensors
+451,10.3390/su122410324,Sustainable wearable system: Human behavior modeling for life-logging activities using K-ary tree hashing classifier,2020,Sustainability (Switzerland)
+452,10.1109/BTAS46853.2019.9185977,"Hierarchical Bloom Filter Framework for Security, Space-efficiency, and Rapid Query Handling in Biometric Systems",2019,"2019 IEEE 10th International Conference on Biometrics Theory, Applications and Systems, BTAS 2019"
+453,10.1109/COINS49042.2020.9191429,Discovering Connected Objects in the Criminal Investigations,2020,"2020 International Conference on Omni-Layer Intelligent Systems, COINS 2020"
+454,10.1016/j.future.2018.02.047,A novel routing algorithm for IoT cloud based on hash offset tree,2018,Future Generation Computer Systems
+455,10.1007/s11277-020-07702-7,Performance Enhancement in Wireless Body Area Networks with Secure Communication,2021,Wireless Personal Communications
+456,10.1007/s10916-019-1378-2,An Improved Authentication and Security on Efficient Generalized Group Key Agreement Using Hyper Elliptic Curve Based Public Key Cryptography for IoT Health Care System,2019,Journal of Medical Systems
+457,10.1109/JIOT.2018.2881129,Flexible and secure data transmission system based on semitensor compressive sensing in wireless body area networks,2019,IEEE Internet of Things Journal
+458,10.1109/UBMK.2018.8566599,Authentication and Authorization Mechanism on Message Queue Telemetry Transport Protocol,2018,UBMK 2018 - 3rd International Conference on Computer Science and Engineering
+459,10.1007/978-3-030-97255-4_3,Proof of Good Service Based on DAGs-To-Blockchain for IoT Applications,2022,Communications in Computer and Information Science
+460,10.1109/AIC55036.2022.9848874,A Formally Verified Message Validation Protocol for Intelligent IoT E-Health Systems,2022,"Proceedings - 2022 IEEE World Conference on Applied Intelligence and Computing, AIC 2022"
+461,10.1016/j.comcom.2020.06.010,A provably secure and efficient anonymous mutual authentication and key agreement protocol for wearable devices in WBAN,2020,Computer Communications
+462,10.14704/WEB/V18SI04/WEB18147,Security and Privacy Aware Communication in Body Area Networks Using Blockchain Technology,2021,Webology
+463,10.3390/s19214625,Cryptanalysis and improvement of a privacy-preserving three-factor authentication protocol for wireless sensor networks,2019,Sensors (Switzerland)
+464,10.34028/18/4/4,Privacy preserving authenticated key agreement based on bilinear pairing for uhealthcare,2021,International Arab Journal of Information Technology
+465,10.1142/S0219649221400049,Cloud-Based Remote RFID Authentication for Security of Smart Internet of Things Applications,2021,Journal of Information and Knowledge Management
+466,10.1109/ACCESS.2019.2926578,Physically Secure Lightweight Anonymous User Authentication Protocol for Internet of Things Using Physically Unclonable Functions,2019,IEEE Access
+467,10.1109/ACCAI53970.2022.9752537,"Improved Secure, Energy and Trustworthiness (SEAT) Hybrid Protocol Using ECC-HMAC for Cluster based WSN",2022,"Proceedings - IEEE International Conference on Advances in Computing, Communication and Applied Informatics, ACCAI 2022"
+468,10.1002/eng2.12176,Multi-user broadcast authentication scheme for wireless sensor network based on elliptic curve cryptography,2020,Engineering Reports
+469,10.3934/mbe.2022546,A Lightweight authentication scheme for IoT against Rogue Base Station Attacks,2022,Mathematical Biosciences and Engineering
+470,10.1007/978-981-33-4909-4_46,Quantum Chaos-Based Encryption Technique for Transmission of Medical Images,2021,Lecture Notes in Electrical Engineering
+471,10.1109/TIFS.2020.2977597,Ed-PUF: Event-Driven Physical Unclonable Function for Camera Authentication in Reactive Monitoring System,2020,IEEE Transactions on Information Forensics and Security
+472,10.1155/2021/8871204,A Secure and Lightweight Three-Factor Remote User Authentication Protocol for Future IoT Applications,2021,Journal of Sensors
+473,10.1016/j.suscom.2017.09.002,A certificateless aggregate signature scheme for healthcare wireless sensor network,2018,Sustainable Computing: Informatics and Systems
+474,10.3837/tiis.2018.04.003,S-FEAR: Secure-fuzzy energy aware routing protocol for wireless sensor networks,2018,KSII Transactions on Internet and Information Systems
+475,10.1145/3432250,PROLISEAN: A New Security Protocol for Programmable Matter,2021,ACM Transactions on Internet Technology
+476,10.1109/JIOT.2021.3055541,O3-R-CP-ABE: An Efficient and Revocable Attribute-Based Encryption Scheme in the Cloud-Assisted IoMT System,2021,IEEE Internet of Things Journal
+477,10.1007/978-3-030-96057-5_6,End-to-End Security Scheme for E-Health Systems Using DNA-Based ECC,2022,Communications in Computer and Information Science
+478,10.1016/j.jnca.2021.103177,LMAAS-IoT: Lightweight multi-factor authentication and authorization scheme for real-time data access in IoT cloud-based environment,2021,Journal of Network and Computer Applications
+479,10.22247/ijcna/2021/209708,Source location privacy for geographical routing in wireless sensor networks: SLPGR,2021,International Journal of Computer Networks and Applications
+480,10.1109/LSENS.2018.2877920,Multivariate Time-Series Similarity Assessment via Unsupervised Representation Learning and Stratified Locality Sensitive Hashing: Application to Early Acute Hypotensive Episode Detection,2019,IEEE Sensors Letters
+481,10.1016/j.matpr.2020.08.519,Enhancing Blockchain security in cloud computing with IoT environment using ECIES and cryptography hash algorithm,2020,Materials Today: Proceedings
+482,10.3390/s20164361,Physical unclonable function and hashing are all you need to mutually authenticate IoT devices,2020,Sensors (Switzerland)
+483,10.1109/ICCES48960.2019.9068153,Improving golay code using hashing technique,2019,Proceedings - ICCES 2019: 2019 14th International Conference on Computer Engineering and Systems
+484,10.1109/JSYST.2018.2883411,DANS: A Secure and Efficient Driver-Abnormal Notification Scheme with IoT Devices over IoV,2019,IEEE Systems Journal
+485,10.1109/ICACCS51430.2021.9441849,A Survey of Key Management Schemes for Large Scale Wireless Sensor Networks,2021,"2021 7th International Conference on Advanced Computing and Communication Systems, ICACCS 2021"
+486,10.3390/s20102868,Lightweight proof of game (LPoG): A proof of work (PoW)’s extended lightweight consensus algorithm for wearable kidneys,2020,Sensors (Switzerland)
+487,10.1016/j.procs.2018.05.040,Privacy Preservation in WSN for Healthcare Application,2018,Procedia Computer Science
+488,10.1109/JIOT.2019.2929803,Blind Batch Encryption-Based Protocol for Secure and Privacy-Preserving Medical Services in Smart Connected Health,2019,IEEE Internet of Things Journal
+489,10.1080/19393555.2021.1919795,IoT privacy preservation using blockchain,2022,Information Security Journal
+490,,A security services of proposed social web of things,2021,"UPB Scientific Bulletin, Series C: Electrical Engineering and Computer Science"
+491,10.1007/s10916-018-1050-2,A Privacy Preservation Secure Cross Layer Protocol Design for IoT Based Wireless Body Area Networks Using ECDSA Framework,2018,Journal of Medical Systems
+492,10.1007/s00500-021-06041-4,Blockchain technology and IoT-edge framework for sharing healthcare services,2021,Soft Computing
+493,10.1109/ACCESS.2020.3028686,A lightweight genetic based algorithm for data security in wireless body area networks,2020,IEEE Access
+494,10.1016/j.future.2017.06.023,Lightweight and privacy-preserving RFID authentication scheme for distributed IoT infrastructure with secure localization services for smart city environment,2018,Future Generation Computer Systems
+495,10.1016/j.ins.2020.01.006,An efficient and provable certificate-based proxy signature scheme for IIoT environment,2020,Information Sciences
+496,10.1109/ICEEICT53079.2022.9768435,IFC_Health: Three-Layer Integrated Framework for Secure Smart Healthcare System,2022,"2022 1st International Conference on Electrical, Electronics, Information and Communication Technologies, ICEEICT 2022"
+497,10.1109/TDSC.2017.2764083,Secure Remote User Authenticated Key Establishment Protocol for Smart Home Environment,2020,IEEE Transactions on Dependable and Secure Computing
+498,10.1504/IJSNET.2020.111789,A secure and privacy-preserving key agreement and mutual authentication scheme,2020,International Journal of Sensor Networks
+499,10.3233/AIS-210601,Smart contracts for automated control system in Blockchain based smart cities,2021,Journal of Ambient Intelligence and Smart Environments
+500,10.3390/app10062007,REISCH: Incorporating lightweight and reliable algorithms into healthcare applications of wsns,2020,Applied Sciences (Switzerland)
+501,10.1109/JIOT.2020.3009024,P-HIP: A Lightweight and Privacy-Aware Host Identity Protocol for Internet of Things,2021,IEEE Internet of Things Journal
+502,10.1109/GLOBECOM48099.2022.10000801,A Secure Data Dissemination Scheme for IoT-Based e-Health Systems using AI and Blockchain,2022,"Proceedings - IEEE Global Communications Conference, GLOBECOM"
+503,10.1109/JIOT.2019.2953519,A New Asymmetrical Encryption Algorithm Based on Semitensor Compressed Sensing in WBANs,2020,IEEE Internet of Things Journal
+504,10.1109/ACCESS.2018.2842713,Tolerating Sensitive-Leakage with Larger Plaintext-Space and Higher Leakage-Rate in Privacy-Aware Internet-of-Things,2018,IEEE Access
+505,10.1109/ACCESS.2021.3083708,An Improved WBSN Key-Agreement Protocol Based on Static Parameters and Hash Functions,2021,IEEE Access
+506,10.1109/ACCESS.2019.2920089,"A Flexible Framework for Exploring, Evaluating, and Comparing SHA-2 Designs",2019,IEEE Access
+507,,An Efficient Mutual Authentication Scheme with Secure Key Exchange in Cloud Based E-health System,2018,"12th INDIACom; 5th International Conference on ""Computing for Sustainable Global Development"", INDIACom 2018"
+508,10.1145/3396474.3396495,Healthcare Center IoT Edge Gateway Based on Containerized Microservices,2020,ACM International Conference Proceeding Series
+509,10.1109/ICSIoT47925.2019.00018,IoT node-node secure communication using RIPEMD-128 and des,2019,"Proceedings - 2019 International Conference on Cyber Security and Internet of Things, ICSIoT 2019"
+510,10.1109/IBSSC53889.2021.9673462,Reliable and Secure Data Transmission in Smart Healthcare Application of Internet of Things,2021,"2021 IEEE Bombay Section Signature Conference, IBSSC 2021"
+511,10.1109/JIOT.2020.2979613,Improved security of a pairing-free certificateless aggregate signature in healthcare wireless medical sensor networks,2020,IEEE Internet of Things Journal
+512,10.1007/s11227-020-03570-x,Towards design and implementation of security and privacy framework for Internet of Medical Things (IoMT) by leveraging blockchain and IPFS technology,2021,Journal of Supercomputing
+513,10.1109/JIOT.2019.2957747,Secure and Traceable Image Transmission Scheme Based on Semitensor Product Compressed Sensing in Telemedicine System,2020,IEEE Internet of Things Journal
+514,10.14569/IJACSA.2018.090152,Improving security of the Telemedicine system for the rural people of Bangladesh,2018,International Journal of Advanced Computer Science and Applications
+515,10.1109/ACCESS.2020.3000790,On the Design of Secure and Efficient Three-Factor Authentication Protocol Using Honey List for Wireless Sensor Networks,2020,IEEE Access
+516,10.1109/ICIPTM54933.2022.9753991,An Enhanced Cloud-Based Healthcare System for Patient Data Privacy and Security Using Hybrid Encryption,2022,"Proceedings of 2nd International Conference on Innovative Practices in Technology and Management, ICIPTM 2022"
+517,10.1109/ACCESS.2020.2991431,Fine-grained access control-enabled logging method on ARM TrustZone,2020,IEEE Access
+518,10.1016/j.comnet.2018.11.021,A lightweight anonymous user authentication and key establishment scheme for wearable devices,2019,Computer Networks
+519,10.1145/3241539.3267775,Poster: A lightweight mutually authenticated key-agreement scheme for wireless body area networks in internet of things environment,2018,"Proceedings of the Annual International Conference on Mobile Computing and Networking, MOBICOM"
+520,,A USB- bluetooth two factor mutual authentication security protocol for wireless sensor networks,2019,International Journal of Recent Technology and Engineering
+521,10.1109/IEMTRONICS51293.2020.9216438,PoRCH: A novel consensus mechanism for blockchain-enabled future SCADA systems in smart grids and industry 4.0,2020,"IEMTRONICS 2020 - International IOT, Electronics and Mechatronics Conference, Proceedings"
+522,10.1504/ijcse.2020.10027435,An internet-of-things-based security scheme for healthcare environment for robust location privacy,2020,International Journal of Computational Science and Engineering
+523,10.1155/2021/3300769,A Lightweight Three-Factor Authentication and Key Agreement Scheme for Multigateway WSNs in IoT,2021,Security and Communication Networks
+524,,Light weight authentication protocol for iot devices to protect medical information,2018,Journal of Advanced Research in Dynamical and Control Systems
+525,10.1109/ICACRS55517.2022.10029259,Attribute Based Encryption in Healthcare Application,2022,"International Conference on Automation, Computing and Renewable Systems, ICACRS 2022 - Proceedings"
+526,10.32604/cmc.2022.020614,An IoT based secure patient health monitoring system,2022,"Computers, Materials and Continua"
+527,10.1109/ACCESS.2021.3049522,Fitness Monitoring System Based on Internet of Things and Big Data Analysis,2021,IEEE Access
+528,10.1109/BigDataSecurity-HPSC-IDS.2019.00017,An Anonymous Mutual Authentication and Key Agreement Scheme in WBAN,2019,"Proceedings - 5th IEEE International Conference on Big Data Security on Cloud, BigDataSecurity 2019, 5th IEEE International Conference on High Performance and Smart Computing, HPSC 2019 and 4th IEEE International Conference on Intelligent Data and Security, IDS 2019"
+529,10.1007/s11276-017-1597-8,A combined public-key scheme in the case of attribute-based for wireless body area networks,2019,Wireless Networks
+530,10.1109/ICOIN.2018.8343151,Data trustworthiness in IoT,2018,International Conference on Information Networking
+531,10.1109/JIOT.2020.3024703,Secure Multifactor Authenticated Key Agreement Scheme for Industrial IoT,2021,IEEE Internet of Things Journal
+532,10.13052/jwe1540-9589.2136,An Efficient and Secure Authentication for Ambient Assisted Living System,2022,Journal of Web Engineering
+533,10.1177/1550147720906796,A lightweight verifiable outsourced decryption of attribute-based encryption scheme for blockchain-enabled wireless body area network in fog computing,2020,International Journal of Distributed Sensor Networks
+534,10.1109/JIOT.2020.2984618,Secure and Lightweight Authentication with Key Agreement for Smart Wearable Systems,2020,IEEE Internet of Things Journal
+535,10.1155/2018/2595273,New Certificateless Aggregate Signature Scheme for Healthcare Multimedia Social Network on Cloud Environment,2018,Security and Communication Networks
+536,10.32890/jict2020.19.3.1,Hybrid cryptographic approach for internet of things applications: A review,2020,Journal of Information and Communication Technology
+537,10.1080/09720502.2020.1721714,An efficient secure authentication scheme for personalized healthcare system,2020,Journal of Interdisciplinary Mathematics
+538,10.1016/j.jnca.2021.103271,A context-aware information-based clone node attack detection scheme in Internet of Things,2022,Journal of Network and Computer Applications
+539,10.1007/s11517-021-02374-2,"ROI-based medical image watermarking for accurate tamper detection, localisation and recovery",2021,Medical and Biological Engineering and Computing
+540,10.1051/e3sconf/202129701056,Architectural scheme of a multi-blockchain in the Agricultural field,2021,E3S Web of Conferences
+541,10.1016/j.eij.2020.05.004,AHKM: An improved class of hash based key management mechanism with combined solution for single hop and multi hop nodes in IoT,2021,Egyptian Informatics Journal
+542,10.1016/j.comcom.2020.01.077,A secure fuzzy extractor based biometric key authentication scheme for body sensor network in Internet of Medical Things,2020,Computer Communications
+543,10.1109/ETECTE55893.2022.10007122,A Secure BlockChain Framework for IoT Healthcare,2022,"2022 International Conference on Emerging Trends in Electrical, Control, and Telecommunication Engineering, ETECTE 2022 - Proceedings"
+544,10.1109/TETC.2020.3027789,Hardware Constructions for Lightweight Cryptographic Block Cipher QARMA with Error Detection Mechanisms,2022,IEEE Transactions on Emerging Topics in Computing
+545,,AES-Present: A new secure IoT-based scheme for Telemedicine and E-Health systems,2018,ARPN Journal of Engineering and Applied Sciences
+546,10.1109/I-SMAC49090.2020.9243573,Block chain based medical reports monitoring system,2020,"Proceedings of the 4th International Conference on IoT in Social, Mobile, Analytics and Cloud, ISMAC 2020"
+547,10.1007/s11276-020-02482-1,Internet of things for healthcare monitoring applications based on RFID clustering scheme,2021,Wireless Networks
+548,10.1007/978-3-031-24801-6_35,A Novel Framework to Detect Anomalous Nodes to Secure Wireless Sensor Networks,2022,Communications in Computer and Information Science
+549,10.1007/s11276-020-02470-5,Optimized mobility management protocol for the IoT based WBAN with an enhanced security,2021,Wireless Networks
+550,10.1109/INFCOMW.2019.8845220,PAKIT: Proactive Authentication and Key Agreement Protocol for Internet of Things,2019,"INFOCOM 2019 - IEEE Conference on Computer Communications Workshops, INFOCOM WKSHPS 2019"
+551,10.1002/cpe.5295,A lightweight anonymous mutual authentication and key agreement scheme for WBAN,2019,Concurrency and Computation: Practice and Experience
+552,10.1007/s11277-020-07304-3,SEEMAKA: Secured Energy-Efficient Mutual Authentication and Key Agreement Scheme for Wireless Body Area Networks,2020,Wireless Personal Communications
+553,10.1002/dac.3879,Codeword Authenticated Key Exchange (CAKE) light weight secure routing protocol for WSN,2019,International Journal of Communication Systems
+554,10.1504/IJICS.2019.101926,An efficient authentication and key agreement scheme for e-health applications in the context of internet of things,2019,International Journal of Information and Computer Security
+555,10.1007/978-3-030-90556-9_8,Leveraging Cloud Inter-zone Architecture for Response Time Reduction,2021,"Lecture Notes of the Institute for Computer Sciences, Social-Informatics and Telecommunications Engineering, LNICST"
+556,10.1016/j.comcom.2021.06.003,Secure and energy-efficient smart building architecture with emerging technology IoT,2021,Computer Communications
+557,10.3390/s20236860,A lightweight three-factor authentication scheme for WHSN architecture,2020,Sensors (Switzerland)
+558,10.32604/cmc.2021.018549,A lightweight certificate-based aggregate signature scheme providing key insulation,2021,"Computers, Materials and Continua"
+559,10.32604/cmc.2022.023769,A Secure and Efficient Signature Scheme for IoT in Healthcare,2022,"Computers, Materials and Continua"
+560,10.1109/ICDIS.2019.00015,Incentivizing Services Sharing in IoT with OSGi and HashGraph,2019,"Proceedings - 2019 2nd International Conference on Data Intelligence and Security, ICDIS 2019"
+561,10.3390/s20051521,An efficient certificateless aggregate signature scheme for blockchain-based medical cyber physical systems,2020,Sensors (Switzerland)
+562,10.1109/ICACCCN51052.2020.9362915,Enhanced Selective Encryption method for Bigdata Sensing Stream using one way Hash Chain Algorithm,2020,"Proceedings - IEEE 2020 2nd International Conference on Advances in Computing, Communication Control and Networking, ICACCCN 2020"
+563,10.1016/j.jisa.2020.102705,An enhanced scalable and secure RFID authentication protocol for WBAN within an IoT environment,2021,Journal of Information Security and Applications
+564,10.1080/03091902.2019.1707890,Certificateless pairing-free authentication scheme for wireless body area network in healthcare management system,2020,Journal of Medical Engineering and Technology
+565,10.1109/TPS-ISA56441.2022.00034,Secure and Efficient Privacy-preserving Authentication Scheme using Cuckoo Filter in Remote Patient Monitoring Network,2022,"Proceedings - 2022 IEEE 4th International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications, TPS-ISA 2022"
+566,10.1109/ICSIoT47925.2019.00006,A centralized data validation approach for distributed healthcare systems in dew-fog computing environment using blockchain,2019,"Proceedings - 2019 International Conference on Cyber Security and Internet of Things, ICSIoT 2019"
+567,10.1109/JSYST.2020.3043358,A Lightweight Provably Secure Digital Short-Signature Technique Using Extended Chaotic Maps for Human-Centered IoT Systems,2021,IEEE Systems Journal
+568,10.1109/TSC.2019.2928303,Ultra Lightweight Multiple-Time Digital Signature for the Internet of Things Devices,2022,IEEE Transactions on Services Computing
+569,10.1016/j.future.2016.05.032,A robust and anonymous patient monitoring system using wireless medical sensor networks,2018,Future Generation Computer Systems
+570,10.1109/ACCESS.2021.3084135,Lightweight Authentication Protocol Using Self-Certified Public Keys for Wireless Body Area Networks in Health-Care Applications,2021,IEEE Access
+571,10.1504/ijguc.2022.126168,A security analysis of lightweight consensus algorithm for wearable kidney,2022,International Journal of Grid and Utility Computing
+572,10.1007/978-981-16-7476-1_16,An Anonymous Communication Scheme Between Nodes Based on Pseudonym and Bilinear Pairing in Big Data Environments,2021,Communications in Computer and Information Science
+573,10.1109/ICOEI.2019.8862708,A study of applications based on elliptic curve cryptography,2019,"Proceedings of the International Conference on Trends in Electronics and Informatics, ICOEI 2019"
+574,10.1155/2019/8145087,Lightweight and Secure Three-Factor Authentication Scheme for Remote Patient Monitoring Using On-Body Wireless Networks,2019,Security and Communication Networks
+575,10.1109/ACCESS.2018.2844406,A lightweight digital signature based security scheme for human-centered internet of things,2018,IEEE Access
+576,10.1109/CloudTech.2018.8713334,Storage and computation optimization of public-key schemes on embedded devices,2018,"2018 4th International Conference on Cloud Computing Technologies and Applications, Cloudtech 2018"
+577,10.1109/JSYST.2020.2968614,BLWN: Blockchain-Based Lightweight Simplified Payment Verification in IoT-Assisted e-Healthcare,2021,IEEE Systems Journal
+578,10.1007/s12652-017-0485-5,A lightweight and anonymous RFID tag authentication protocol with cloud assistance for e-healthcare applications,2018,Journal of Ambient Intelligence and Humanized Computing
+579,10.1007/s11227-021-03637-3,An intelligent internet of things-based secure healthcare framework using blockchain technology with an optimal deep learning model,2021,Journal of Supercomputing
+580,10.1109/ICC42927.2021.9500873,Security Improvement and Privacy Preservation in E-Health,2021,IEEE International Conference on Communications
+581,10.1109/INFOCOM.2018.8485982,Stochastic Models and Wide-Area Network Measurements for Blockchain Design and Analysis,2018,Proceedings - IEEE INFOCOM
+582,10.1016/j.jisa.2021.102817,Lightweight fog computing-based authentication protocols using physically unclonable functions for internet of medical things,2021,Journal of Information Security and Applications
+583,10.1109/ACCESS.2022.3153069,REAS-TMIS: Resource-Efficient Authentication Scheme for Telecare Medical Information System,2022,IEEE Access
+584,10.1109/ACCESS.2021.3058849,"Cryptosystem Conversion, Packing and Matrix Processing of Homomorphically Encrypted Data: Application to IOT Devices",2021,IEEE Access
+585,10.1109/GECOST55694.2022.10010423,A Lightweight Multifactor Authentication Scheme for Wireless Sensor Networks in the Internet of Things,2022,"2022 International Conference on Green Energy, Computing and Sustainable Technology, GECOST 2022"
+586,10.1109/ICCES48960.2019.9068157,Compact aggregate short-lived signatures for consortium consensus protocols,2019,Proceedings - ICCES 2019: 2019 14th International Conference on Computer Engineering and Systems
+587,10.1109/JIOT.2021.3055843,SCBS: A Short Certificate-Based Signature Scheme with Efficient Aggregation for Industrial-Internet-of-Things Environment,2021,IEEE Internet of Things Journal
+588,10.1504/IJAIP.2021.117614,"A complete secure cloud-based WBAN framework for health data transmission by implementing authenticity, confidentiality and integrity",2021,International Journal of Advanced Intelligence Paradigms
+589,,Lightweight Symmetric Encryption Scheme for Public Healthcare Clouds,2022,"13th International Conference on Advances in Computing, Control, and Telecommunication Technologies, ACT 2022"
+590,10.1109/ACCESS.2019.2921999,Logical Tree Based Secure Rekeying Management for Smart Devices Groups in IoT Enabled WSN,2019,IEEE Access
+591,10.1007/s11277-021-08430-2,On the Security of “Secure and Lightweight Authentication with Key Agreement for Smart Wearable Systems”,2021,Wireless Personal Communications
+592,10.4018/JOEUC.20210501.oa1,A lightweight three-factor anonymous authentication scheme with privacy protection for personalized healthcare applications,2021,Journal of Organizational and End User Computing
+593,10.1109/ACCESS.2020.3001152,CSEF: Cloud-Based Secure and Efficient Framework for Smart Medical System Using ECC,2020,IEEE Access
+594,10.1109/JSYST.2020.2970167,A Lightweight ECC-Based Authentication Scheme for Internet of Things (IoT),2020,IEEE Systems Journal
+595,10.3837/tiis.2018.01.023,Security analysis of the photon lightweight cryptosystem in the wireless body area network,2018,KSII Transactions on Internet and Information Systems
+596,10.1007/978-3-030-23502-4_6,Toward accurate and efficient emulation of public blockchains in the cloud,2019,Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)
+597,10.1109/ICC.2019.8761147,A Hierarchical Sharding Protocol for Multi-Domain IoT Blockchains,2019,IEEE International Conference on Communications
+598,10.1007/978-981-15-4409-5_6,Enhanced Password-Based Authentication Mechanism in Cloud Computing with Extended Honey Encryption (XHE): A Case Study on Diabetes Dataset,2021,Advances in Intelligent Systems and Computing
+599,10.1145/3203217.3206426,Digital signatures and signcryption schemes on embedded devices: A trade-off between computation and storage,2018,"2018 ACM International Conference on Computing Frontiers, CF 2018 - Proceedings"
+600,10.1007/s11277-018-5968-y,A Secure Crypto Base Authentication and Communication Suite in Wireless Body Area Network (WBAN) for IoT Applications,2018,Wireless Personal Communications
+601,10.1016/j.cmpb.2019.105054,An improved three-factor authentication scheme for patient monitoring using WSN in remote health-care system,2019,Computer Methods and Programs in Biomedicine
+602,10.1155/2022/8293716,Blockchain-Empowered Secure and Privacy-Preserving Health Data Sharing in Edge-Based IoMT,2022,Security and Communication Networks
+603,10.1109/ACCESS.2018.2873288,Precomputation Methods for UOV Signature on Energy-Harvesting Sensors,2018,IEEE Access
+604,10.11591/ijeecs.v11.i1.pp256-262,Robust security for health information by ECC with signature hash function in WBAN,2018,Indonesian Journal of Electrical Engineering and Computer Science
+605,10.1155/2020/8829319,An Identity-Based Anonymous Three-Party Authenticated Protocol for IoT Infrastructure,2020,Journal of Sensors
+606,10.1136/bcr-2021-242884,Severe acquired haemophilia associated with asymptomatic SARS-CoV-2 infection,2021,BMJ Case Reports
+607,10.1049/iet-ifs.2019.0491,Lightweight and privacy-preserving authentication scheme with the resilience of desynchronisation attacks for WBANs,2020,IET Information Security
+608,10.1002/ett.3946,A secure Internet of Things medical information sharing and emergency notification system based on nonrepudiation mechanism,2021,Transactions on Emerging Telecommunications Technologies
+609,10.1007/978-3-030-99584-3_52,A Provably Secure User Authentication Scheme Over Unreliable Networks,2022,Lecture Notes in Networks and Systems
+610,10.1145/3400286.3418256,Secure and low computation authentication protocol for Wireless Body Area Network with ECC and 2D hash chain,2020,ACM International Conference Proceeding Series
+611,10.1002/cpe.6144,Efficient and secure routing protocol based on Blockchain approach for wireless sensor networks,2021,Concurrency and Computation: Practice and Experience
+612,10.1504/IJSNET.2018.088384,A traceable threshold attribute-based signcryption for mHealthcare social network,2018,International Journal of Sensor Networks
+613,10.1109/ICACITE53722.2022.9823802,"A Framework for Big Data Analytics with Wireless Communication of Network, Internet of Things and Cyber Security",2022,"2022 2nd International Conference on Advance Computing and Innovative Technologies in Engineering, ICACITE 2022"
+614,10.1109/SmartIoT.2019.00054,Secure healthcare data aggregation and deduplication scheme for FoG-orineted IoT,2019,"Proceedings - 2019 IEEE International Conference on Smart Internet of Things, SmartIoT 2019"
+615,10.3390/s20247136,A secure and lightweight three-factor-based authentication scheme for smart healthcare systems,2020,Sensors (Switzerland)
+616,10.1007/s11036-018-1149-1,Decentralised Functional Signatures,2019,Mobile Networks and Applications
+617,10.1109/ICC40277.2020.9149383,ECC-based Secure and Provable Authentication Mechanism for Smart Healthcare Ecosystem,2020,IEEE International Conference on Communications
+618,10.3390/s19194239,An aggregate signature scheme based on a trapdoor hash function for the internet of things,2019,Sensors (Switzerland)
+619,10.32604/iasc.2022.024715,Crypto Hash Based Malware Detection in IoMT Framework,2022,Intelligent Automation and Soft Computing
+620,10.1007/978-981-15-6634-9_28,An Effective Block-Chain Based Authentication Technique for Cloud Based IoT,2020,Communications in Computer and Information Science
+621,10.1109/UEMCON.2018.8796656,Improve Healthcare Safety Using Hash-Based Authentication Protocol for RFID Syste,2018,"2018 9th IEEE Annual Ubiquitous Computing, Electronics and Mobile Communication Conference, UEMCON 2018"
+622,10.1109/TCC.2015.2485199,Cloud-Based Fine-Grained Health Information Access Control Framework for LightweightIoT Devices with Dynamic Auditing andAttribute Revocation,2018,IEEE Transactions on Cloud Computing
+623,10.1109/ACCESS.2021.3101308,Secure Health Fog: A Novel Framework for Personalized Recommendations Based on Adaptive Model Tuning,2021,IEEE Access
+624,10.1002/dac.3514,On the design of secure user authenticated key management scheme for multigateway-based wireless sensor networks using ECC,2018,International Journal of Communication Systems
+625,10.3233/IDT-170182,Enhanced secure transmission of data in WBAN with predictive model for health care applications,2019,Intelligent Decision Technologies
+626,10.1007/s11277-021-08853-x,LIMAP: A Lightweight Multilayer Authentication Protocol for WBAN,2021,Wireless Personal Communications
+627,10.1109/TII.2018.2808190,Context-Sensitive Access in Industrial Internet of Things (IIoT) Healthcare Applications,2018,IEEE Transactions on Industrial Informatics
+628,10.1515/bmt-2019-0123,"A new adaptive XOR, hashing and encryption-based authentication protocol for secure transmission of the medical data in Internet of Things (IoT)",2021,Biomedizinische Technik
+629,10.1007/978-981-13-7403-6_44,A Secured Biometric-Based Authentication Scheme in IoT-Based Patient Monitoring System,2020,Advances in Intelligent Systems and Computing
+630,10.1016/j.comnet.2020.107333,A lightweight and secure two-factor authentication scheme for wireless body area networks in health-care IoT,2020,Computer Networks

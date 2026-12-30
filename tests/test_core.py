@@ -56,3 +56,9 @@ def test_unknown_input_is_never_safe():
 def test_ambiguous_design_two_readings():
     assert check(load("designs/divya2025.json"))[0].verdict == "SAFE"
     assert check(load("designs/divya2025b.json"))[0].verdict == "LEAK"
+
+
+def test_unkeyed_det_tag_on_hard_input_is_equality():
+    # found while validating the checker: a deterministic tag over a high-entropy
+    # input (fingerprint features) must still be flagged, because it links records
+    assert [f.verdict for f in check(load("designs/scirep2026fp.json"))] == ["EQUALITY"]

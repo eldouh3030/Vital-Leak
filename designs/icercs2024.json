@@ -1,0 +1,22 @@
+{
+ "name": "AES then SHA-256 of ciphertext (negative control)",
+ "ref": "ICERCS 2024, 10.1109/ICERCS63125.2024.10895327",
+ "fields": {
+  "d": {
+   "kind": "int",
+   "size": 231
+  }
+ },
+ "exposures": [
+  {
+   "id": "E1",
+   "op": "hash",
+   "inputs": [
+    "d"
+   ],
+   "observer": "ledger",
+   "over": "ciphertext",
+   "note": "hash of AES ciphertext"
+  }
+ ]
+}
