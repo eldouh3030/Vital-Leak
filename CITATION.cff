@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "Vital Leak: code and data for a systematic study of low-entropy leakage in IoMT security designs"
-version: 1.0.0
-date-released: 2026-11-26
+title: "Hashed but Not Hidden (Vital Leak): code and data for a study of guessable patient data behind IoMT security designs"
+version: 1.1.0
+date-released: 2026-12-30
 license: MIT
 repository-code: "https://github.com/eldouh3030/Vital-Leak"
 authors:
