@@ -7,3 +7,4 @@ python3 run_freq.py $E $M $O/frequency.csv
 python3 run_meta.py $E $M $O/metadata.csv
 python3 run_fixes.py --eicu $E --out $O
 python3 run_timing.py --eicu $E --mimic $M --out $O
+python run_timing_extra.py --eicu data/vitalPeriodic.csv.gz --mimic data/mimic-iv-demo.zip --out results/revision
